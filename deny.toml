@@ -1,0 +1,73 @@
+# Rules for the crates in Cargo.lock, checked with cargo-deny. clients/rust has its own file.
+
+[graph]
+all-features = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-git = [
+  "https://github.com/tensor-foundation/escrow",
+  "https://github.com/tensor-foundation/whitelist",
+]
+
+[bans]
+multiple-versions = "allow"
+
+# Crates that may run a build script. Read the script before adding one.
+[bans.build]
+allow-build-scripts = [
+  "ahash",
+  "anyhow",
+  "blake3",
+  "bv",
+  "crossbeam-utils",
+  "crunchy",
+  "generic-array",
+  "getrandom",
+  "im",
+  "libc",
+  "libsecp256k1",
+  "lock_api",
+  "memoffset",
+  "num-bigint",
+  "num-traits",
+  "parking_lot_core",
+  "paste",
+  "proc-macro2",
+  "rayon-core",
+  "rustversion",
+  "semver",
+  "serde",
+  "serde_json",
+  "solana-frozen-abi",
+  "solana-frozen-abi-macro",
+  "solana-program",
+  "solana-sdk",
+  "syn",
+  "thiserror",
+  "typenum",
+  "wasm-bindgen",
+  "wasm-bindgen-shared",
+  "winapi",
+  "winapi-i686-pc-windows-gnu",
+  "winapi-x86_64-pc-windows-gnu",
+  "windows_aarch64_gnullvm",
+  "windows_aarch64_msvc",
+  "windows_i686_gnu",
+  "windows_i686_msvc",
+  "windows_x86_64_gnu",
+  "windows_x86_64_gnullvm",
+  "windows_x86_64_msvc",
+]
+
+# Known advisories, and why each one is acceptable for now.
+[advisories]
+ignore = [
+  { id = "RUSTSEC-2022-0093", reason = "solana-sdk requires ed25519-dalek 1. Host builds only, and nothing here signs with it." },
+  { id = "RUSTSEC-2024-0344", reason = "solana-program requires curve25519-dalek 3. Host builds only, and nothing here signs with it." },
+  { id = "RUSTSEC-2026-0204", reason = "Host builds only, through rayon. Only formatting a null pointer triggers it. Fixed in crossbeam-epoch 0.9.20." },
+  { id = "RUSTSEC-2026-0620", reason = "Only affects the simd_backend feature of curve25519-dalek, which nothing enables." },
+  { id = "RUSTSEC-2026-0650", reason = "Nothing here parses JSON. The fix needs Rust 1.71, and cargo build-sbf has 1.68." },
+  { id = "RUSTSEC-2026-0659", reason = "Nothing here parses JSON. The fix needs Rust 1.71, and cargo build-sbf has 1.68." },
+]

@@ -69,6 +69,15 @@ If a security fix cannot wait, select that exact version and explain why in your
 CARGO_RESOLVER_INCOMPATIBLE_PUBLISH_AGE=allow cargo +stable update -p <crate> --precise <version>
 ```
 
+[cargo-deny](https://embarkstudios.github.io/cargo-deny/) checks where the crates come from and which ones may run a build script, and it reports known security advisories. The root folder and `clients/rust` each have a `deny.toml` with the rules for their lockfile. Run it in both folders:
+
+```sh
+cargo deny --locked check bans sources
+cargo deny --locked --exclude-dev check advisories
+```
+
+`--exclude-dev` leaves out the crates that only tests use.
+
 ## Setting up CI/CD using GitHub actions
 
 Most of the CI/CD should already be set up for you and the `.github/.env` file can be used to tweak the variables of the workflows.
