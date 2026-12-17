@@ -41,6 +41,18 @@ pnpm generate
 
 You will need to run `pnpm generate` to re-generate the clients when something changes in the program(s).
 
+## Managing dependencies
+
+A new release has to be at least 7 days old before this project uses it. Most malicious releases are found and removed within that time.
+
+### npm packages
+
+pnpm enforces this with `minimumReleaseAge` in `pnpm-workspace.yaml`. Every folder with a `package.json` needs its own copy of that file, because pnpm does not apply the settings of a parent folder.
+
+- `pnpm install`, `pnpm add` and `pnpm update` only accept versions that are old enough. `pnpm install` also checks the versions that are already in `pnpm-lock.yaml`.
+- Install scripts are blocked. If a new package has one, `pnpm install` fails until you list the package under `allowBuilds`. Use `false` unless the package does not work without its script, and read the script before you use `true`.
+- If a security fix cannot wait, add that exact version to `minimumReleaseAgeExclude` and explain why in your pull request. Remove the entry once the version is 7 days old.
+
 ## Setting up CI/CD using GitHub actions
 
 Most of the CI/CD should already be set up for you and the `.github/.env` file can be used to tweak the variables of the workflows.
