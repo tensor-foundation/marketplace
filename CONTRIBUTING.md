@@ -53,6 +53,22 @@ pnpm enforces this with `minimumReleaseAge` in `pnpm-workspace.yaml`. Every fold
 - Install scripts are blocked. If a new package has one, `pnpm install` fails until you list the package under `allowBuilds`. Use `false` unless the package does not work without its script, and read the script before you use `true`.
 - If a security fix cannot wait, add that exact version to `minimumReleaseAgeExclude` and explain why in your pull request. Remove the entry once the version is 7 days old.
 
+### Crates
+
+Cargo 1.100 and newer enforce this with `global-min-publish-age` in `.cargo/config.toml`. Older versions ignore the setting, so use a recent one to add or update a crate, and change one crate at a time:
+
+```sh
+cargo +stable update -p <crate>
+```
+
+Recent versions also change `version = 3` at the top of `Cargo.lock` to `version = 4`, which the Rust 1.68 toolchain of `cargo build-sbf` cannot read. Change it back before you commit.
+
+If a security fix cannot wait, select that exact version and explain why in your pull request:
+
+```sh
+CARGO_RESOLVER_INCOMPATIBLE_PUBLISH_AGE=allow cargo +stable update -p <crate> --precise <version>
+```
+
 ## Setting up CI/CD using GitHub actions
 
 Most of the CI/CD should already be set up for you and the `.github/.env` file can be used to tweak the variables of the workflows.
