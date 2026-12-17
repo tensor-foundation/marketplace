@@ -16,12 +16,12 @@
     "@tensor-hq:registry": "https://npm.pkg.github.com"
   },
   "scripts": {
-    "build": "rm -rf ./dist && yarn tsc && yarn tsc --p tsconfig.cjs.json && yarn tsc --p tsconfig.tests.json",
+    "build": "rm -rf ./dist && tsc && tsc --p tsconfig.cjs.json && tsc --p tsconfig.tests.json",
     "test": "./anchor-test.sh",
     "push": "git push --atomic",
-    "publish:private": "yarn build:ts && yarn npm publish",
-    "pubpush": "yarn build:ts && yarn npm publish && yarn push",
-    "upgrade": "yarn add @tensor-hq/tensor-common @tensor-hq/tensorswap-ts"
+    "publish:private": "pnpm build && pnpm publish --no-git-checks",
+    "pubpush": "pnpm build && pnpm publish --no-git-checks && pnpm push",
+    "upgrade:tensor": "pnpm add @tensor-hq/tensor-common @tensor-hq/tensorswap-ts@npm:@tensor-oss/tensorswap-sdk"
   },
   "dependencies": {
     "@coral-xyz/anchor": "0.26.0",
@@ -37,7 +37,7 @@
     "@solana/web3.js": "^1.75.0",
     "@tensor-hq/tensor-common": "^5.3.0",
     "@tensor-hq/tensor-tests-common": "^0.4.0",
-    "@tensor-hq/tensorswap-ts": "^4.3.0",
+    "@tensor-hq/tensorswap-ts": "npm:@tensor-oss/tensorswap-sdk@4.3.0",
     "@wen-foundation/wen-new-standard": "^0.4.1-alpha",
     "bn.js": "^5.2.1",
     "borsh": "^0.7.0",
@@ -68,5 +68,10 @@
     "ts-node": "^10.9.1",
     "typescript": "^4.3.5"
   },
-  "packageManager": "yarn@3.3.1"
+  "packageManager": "pnpm@9.14.0",
+  "pnpm": {
+    "overrides": {
+      "@metaplex-foundation/umi": "^0.8.10"
+    }
+  }
 }
