@@ -32,7 +32,7 @@ jobs:
       - name: Start validator
         uses: tensor-foundation/actions/start-validator@v3
         with:
-          node: "18.x"
+          node: ${{ env.NODE_VERSION }}
           solana: ${{ env.SOLANA_VERSION }}
           cache: ${{ env.CACHE }}
 
