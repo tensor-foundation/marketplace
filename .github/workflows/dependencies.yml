@@ -1,0 +1,96 @@
+name: Dependencies
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  npm:
+    name: npm packages
+    runs-on: ubuntu-latest
+    steps:
+      - name: Git checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Load environment variables
+        run: cat .github/.env >> $GITHUB_ENV
+
+      - name: Install Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          package-manager-cache: false
+
+      - name: Install pnpm
+        run: corepack enable pnpm
+
+      - name: Check release ages
+        run: |
+          folders=$(git ls-files '*package.json' | xargs dirname)
+          for folder in $folders; do
+            echo "$folder"
+            cd "$GITHUB_WORKSPACE/$folder"
+            if ! [ "$(pnpm config get minimumReleaseAge)" -ge 10080 ]; then
+              echo "::error::$folder/pnpm-workspace.yaml must set minimumReleaseAge to at least 10080"
+              exit 1
+            fi
+            # Checks the age of every locked version without installing anything.
+            if [ -f pnpm-lock.yaml ]; then
+              pnpm install --frozen-lockfile --lockfile-only
+            fi
+          done
+
+  crates:
+    name: Crates
+    runs-on: ubuntu-latest
+    env:
+      CARGO_DENY_VERSION: 0.22.3
+      CARGO_DENY_SHA256: f035cdae94653ba549241b4ef9e442b35649e9f7f5c1ee462381571763a9ff8c
+    steps:
+      - name: Git checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Load environment variables
+        run: cat .github/.env >> $GITHUB_ENV
+
+      - name: Install Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          package-manager-cache: false
+
+      - name: Check release ages
+        run: node scripts/check-cargo-lock.mjs
+
+      - name: Install cargo-deny
+        working-directory: ${{ runner.temp }}
+        run: |
+          name=cargo-deny-$CARGO_DENY_VERSION-x86_64-unknown-linux-musl
+          curl -fsSLO --retry 3 https://github.com/EmbarkStudios/cargo-deny/releases/download/$CARGO_DENY_VERSION/$name.tar.gz
+          echo "$CARGO_DENY_SHA256  $name.tar.gz" | sha256sum --check
+          tar -xzf $name.tar.gz
+          echo "$RUNNER_TEMP/$name" >> $GITHUB_PATH
+
+      - name: Check sources and build scripts
+        run: |
+          cargo deny --locked check bans sources
+          cargo deny --locked --manifest-path clients/rust/Cargo.toml check bans sources
+
+      # New advisories appear without any change here, so they must not block other work.
+      - name: Check advisories
+        continue-on-error: true
+        run: cargo deny --locked --exclude-dev check advisories
+
+      - name: Check advisories of the Rust client
+        continue-on-error: true
+        run: cargo deny --locked --exclude-dev --manifest-path clients/rust/Cargo.toml check advisories

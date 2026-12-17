@@ -78,6 +78,10 @@ cargo deny --locked --exclude-dev check advisories
 
 `--exclude-dev` leaves out the crates that only tests use.
 
+### Checks
+
+The "Dependencies" workflow checks all of this on every pull request to `main`. It also looks up the publish date of every locked crate, because Cargo does not check the ones that are already in a lockfile. You can run that check with `node scripts/check-cargo-lock.mjs`. If a crate version cannot wait, also add it to `EXCEPTIONS` in that script.
+
 ## Setting up CI/CD using GitHub actions
 
 Most of the CI/CD should already be set up for you and the `.github/.env` file can be used to tweak the variables of the workflows.
