@@ -4,7 +4,16 @@ import { parse as parseToml } from "@iarna/toml";
 process.env.FORCE_COLOR = 3;
 process.env.CARGO_TERM_COLOR = "always";
 
-export const workingDirectory = (await $`pwd`.quiet()).toString().trim();
+// Print every command and its output. Commands that should stay hidden need
+// $({ quiet: true })`...`, because zx prints a command before .quiet() applies.
+$.verbose = true;
+
+// Let commands read from the terminal.
+$.stdio = ["inherit", "pipe", "pipe"];
+
+export const workingDirectory = (await $({ quiet: true })`pwd`)
+  .toString()
+  .trim();
 
 export function getAllProgramIdls() {
   return getAllProgramFolders().map((folder) =>

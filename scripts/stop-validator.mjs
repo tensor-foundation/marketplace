@@ -1,11 +1,12 @@
 #!/usr/bin/env zx
 import 'zx/globals';
 
-const isValidatorRunning = (await $`lsof -t -i:8899`.quiet().exitCode) === 0;
+const isValidatorRunning =
+  (await $({ quiet: true })`lsof -t -i:8899`.exitCode) === 0;
 
 if (isValidatorRunning) {
   // Kill the validator if it's already running.
-  await $`pkill -f solana-test-validator`.quiet();
+  await $({ quiet: true })`pkill -f solana-test-validator`;
   await sleep(1000);
   echo(chalk.green('Local validator terminated!'));
 } else {
