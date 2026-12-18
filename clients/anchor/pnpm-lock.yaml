@@ -13,16 +13,16 @@ importers:
     dependencies:
       '@coral-xyz/anchor':
         specifier: 0.26.0
-        version: 0.26.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+        version: 0.26.0(bufferutil@4.0.7)(typescript@4.9.5)
       '@metaplex-foundation/mpl-bubblegum':
         specifier: ~0.8.0
-        version: 0.8.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+        version: 0.8.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
       '@metaplex-foundation/mpl-core':
         specifier: ^0.4.3
         version: 0.4.3(@metaplex-foundation/umi@0.8.10)(@noble/hashes@1.3.3)
       '@metaplex-foundation/mpl-token-metadata':
         specifier: ^2.13.0
-        version: 2.13.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+        version: 2.13.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
       '@metaplex-foundation/mpl-toolbox':
         specifier: ^0.9.4
         version: 0.9.4(@metaplex-foundation/umi@0.8.10)
@@ -31,34 +31,34 @@ importers:
         version: 0.8.10
       '@metaplex-foundation/umi-rpc-web3js':
         specifier: ^0.9.1
-        version: 0.9.1(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))
+        version: 0.9.1(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))
       '@msgpack/msgpack':
         specifier: ^3.0.0-beta2
         version: 3.0.0-beta2
       '@solana/spl-account-compression':
         specifier: ^0.1.7
-        version: 0.1.7(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+        version: 0.1.7(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
       '@solana/spl-token':
         specifier: ^0.4.0
-        version: 0.4.0(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+        version: 0.4.0(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@4.9.5)
       '@solana/web3.js':
         specifier: ^1.75.0
-        version: 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+        version: 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       '@tensor-hq/tensor-common':
         specifier: ^5.3.0
-        version: 5.3.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@5.0.10)
+        version: 5.3.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@4.9.5)
       '@tensor-hq/tensor-tests-common':
         specifier: ^0.4.0
-        version: 0.4.0(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bn.js@5.2.1)(bufferutil@4.0.7)(chai@4.3.7)(debug@4.3.4(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+        version: 0.4.0(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bn.js@5.2.5)(bufferutil@4.0.7)(chai@4.3.7)(debug@4.3.4(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(typescript@4.9.5)
       '@tensor-hq/tensorswap-ts':
         specifier: npm:@tensor-oss/tensorswap-sdk@4.3.0
-        version: '@tensor-oss/tensorswap-sdk@4.3.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(utf-8-validate@5.0.10)'
+        version: '@tensor-oss/tensorswap-sdk@4.3.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(typescript@4.9.5)'
       '@wen-foundation/wen-new-standard':
         specifier: ^0.4.1-alpha
-        version: 0.4.1-alpha(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))
+        version: 0.4.1-alpha(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))
       bn.js:
-        specifier: ^5.2.1
-        version: 5.2.1
+        specifier: ^5.2.3
+        version: 5.2.5
       borsh:
         specifier: ^0.7.0
         version: 0.7.0
@@ -77,16 +77,16 @@ importers:
         version: 3.0.1(@metaplex-foundation/umi@0.8.10)
       '@metaplex-foundation/umi-bundle-defaults':
         specifier: ^0.8.10
-        version: 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))
+        version: 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))
       '@metaplex-foundation/umi-web3js-adapters':
         specifier: ^0.8.10
-        version: 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))
+        version: 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))
       '@noble/hashes':
         specifier: ^1.3.1
         version: 1.3.3
       '@saberhq/solana-contrib':
         specifier: ^1.14.11
-        version: 1.14.11(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bn.js@5.2.1)
+        version: 1.14.11(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bn.js@5.2.5)
       '@types/bn.js':
         specifier: ^5.1.1
         version: 5.1.1
@@ -115,17 +115,17 @@ importers:
         specifier: ^3.1.1
         version: 3.1.1
       merkletreejs:
-        specifier: ^0.3.10
-        version: 0.3.10
+        specifier: ^0.4.1
+        version: 0.4.1
       mocha:
-        specifier: ^10.2.0
-        version: 10.2.0
+        specifier: ^10.8.2
+        version: 10.8.2
       prettier:
         specifier: ^2.6.2
         version: 2.8.7
       ts-mocha:
         specifier: ^10.0.0
-        version: 10.0.0(mocha@10.2.0)
+        version: 10.0.0(mocha@10.8.2)
       ts-node:
         specifier: ^10.9.1
         version: 10.9.1(@types/node@18.16.1)(typescript@4.9.5)
@@ -137,6 +137,10 @@ packages:
 
   '@babel/runtime@7.21.0':
     resolution: {integrity: sha512-xwII0//EObnq89Ji5AKYQaRYiW/nZ3llSv29d49IuxPhKbtJoLP+9QUUZ4nVragQVtaVGeZrpB+ZtG/Pdy/POw==}
+    engines: {node: '>=6.9.0'}
+
+  '@babel/runtime@7.29.17':
+    resolution: {integrity: sha512-CvlZdpED5dsu21yK0DfpXksJWt1zeW09lY49hp7P9cA5Qedx/QkwEs1PfluSJjijH9i94oT9LmtgGWlPY8ISzw==}
     engines: {node: '>=6.9.0'}
 
   '@coral-xyz/anchor@0.26.0':
@@ -210,9 +214,6 @@ packages:
 
   '@metaplex-foundation/mpl-token-metadata@2.13.0':
     resolution: {integrity: sha512-Fl/8I0L9rv4bKTV/RAl5YIbJe9SnQPInKvLz+xR1fEc4/VQkuCn3RPgypfUMEKWmCznzaw4sApDxy6CFS4qmJw==}
-
-  '@metaplex-foundation/mpl-token-metadata@2.9.1':
-    resolution: {integrity: sha512-QmeWBG7y2Uu9FyD1JiclPmJtkYA1sd/Vh9US9H9zTGNWnyogM60hqZ9yVcibvkO+aSsWd0ZJIsMXZlewXIx0IQ==}
 
   '@metaplex-foundation/mpl-toolbox@0.9.4':
     resolution: {integrity: sha512-fd6JxfoLbj/MM8FG2x91KYVy1U6AjBQw4qjt7+Da3trzQaWnSaYHDcYRG/53xqfvZ9qofY1T2t53GXPlD87lnQ==}
@@ -319,18 +320,21 @@ packages:
   '@noble/curves@1.3.0':
     resolution: {integrity: sha512-t01iSXPuN+Eqzb4eBX0S5oubSqXbK/xXa1Ne18Hj8f9pStxztHCE2gfboSp/dZRLSqfuLpRK2nDXDK+W9puocA==}
 
-  '@noble/ed25519@1.7.3':
-    resolution: {integrity: sha512-iR8GBkDt0Q3GyaVcIu7mSsVIqnFbkbRzGLWlvhwunacoLwt4J3swfKhfaM6rN6WY+TBGoYT1GtT1mIh2/jGbRQ==}
-
-  '@noble/hashes@1.3.0':
-    resolution: {integrity: sha512-ilHEACi9DwqJB0pw7kv+Apvh50jiiSyR/cQ3y4W7lOR5mhvn/50FLUfsnfJz0BDZtl/RR16kXvptiv6q1msYZg==}
+  '@noble/curves@1.9.7':
+    resolution: {integrity: sha512-gbKGcRUYIjA3/zCCNaWDciTMFI0dCkvou3TL8Zmy5Nc7sJ47a0jtOeZoTaMxkuqRo9cRhjOdZJXegxYE5FN/xw==}
+    engines: {node: ^14.21.3 || >=16}
 
   '@noble/hashes@1.3.3':
     resolution: {integrity: sha512-V7/fPHgl+jsVPXqqeOzT8egNj2iBIVt+ECeMMG8TdcnTikP3oaBtUVqpT/gYCR68aEBJSF+XbYUxStjbFMqIIA==}
     engines: {node: '>= 16'}
 
-  '@noble/secp256k1@1.7.1':
-    resolution: {integrity: sha512-hOUk6AyBFmqVrv7k5WAw/LpszxVbj9gGN4JRkIX52fdFAj1UA61KXmZDvqVEm+pOyec3+fIeZB02LYa/pWOArw==}
+  '@noble/hashes@1.8.0':
+    resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
+    engines: {node: ^14.21.3 || >=16}
+
+  '@noble/hashes@1.8.2':
+    resolution: {integrity: sha512-VikVyIydzTgljeRv24Tm3dC6OlUzV9maz6WNtXgNsXXqSWsLggZ5SiVRjnIOuPIscCxpV/8PszvRW2mpsVgKBA==}
+    engines: {node: ^14.21.3 || >=16}
 
   '@saberhq/option-utils@1.14.11':
     resolution: {integrity: sha512-v75bHrUYp791lGN6PnbX7eg8T8WbdGSX1y591IhC3WgZDdXPxC/lY1Puv/g9pXxytyCrftTLFehv8+2odMKsyw==}
@@ -352,16 +356,44 @@ packages:
   '@solana/codecs-core@2.0.0-experimental.8618508':
     resolution: {integrity: sha512-JCz7mKjVKtfZxkuDtwMAUgA7YvJcA2BwpZaA1NOLcted4OMC4Prwa3DUe3f3181ixPYaRyptbF0Ikq2MbDkYEA==}
 
+  '@solana/codecs-core@5.5.1':
+    resolution: {integrity: sha512-TgBt//bbKBct0t6/MpA8ElaOA3sa8eYVvR7LGslCZ84WiAwwjCY0lW/lOYsFHJQzwREMdUyuEyy5YWBKtdh8Rw==}
+    engines: {node: '>=20.18.0'}
+    peerDependencies:
+      typescript: ^5.0.0
+    peerDependenciesMeta:
+      typescript:
+        optional: true
+
   '@solana/codecs-data-structures@2.0.0-experimental.8618508':
     resolution: {integrity: sha512-sLpjL9sqzaDdkloBPV61Rht1tgaKq98BCtIKRuyscIrmVPu3wu0Bavk2n/QekmUzaTsj7K1pVSniM0YqCdnEBw==}
 
   '@solana/codecs-numbers@2.0.0-experimental.8618508':
     resolution: {integrity: sha512-EXQKfzFr3CkKKNzKSZPOOOzchXsFe90TVONWsSnVkonO9z+nGKALE0/L9uBmIFGgdzhhU9QQVFvxBMclIDJo2Q==}
 
+  '@solana/codecs-numbers@5.5.1':
+    resolution: {integrity: sha512-rllMIZAHqmtvC0HO/dc/21wDuWaD0B8Ryv8o+YtsICQBuiL/0U4AGwH7Pi5GNFySYk0/crSuwfIqQFtmxNSPFw==}
+    engines: {node: '>=20.18.0'}
+    peerDependencies:
+      typescript: ^5.0.0
+    peerDependenciesMeta:
+      typescript:
+        optional: true
+
   '@solana/codecs-strings@2.0.0-experimental.8618508':
     resolution: {integrity: sha512-b2yhinr1+oe+JDmnnsV0641KQqqDG8AQ16Z/x7GVWO+AWHMpRlHWVXOq8U1yhPMA4VXxl7i+D+C6ql0VGFp0GA==}
     peerDependencies:
       fastestsmallesttextencoderdecoder: ^1.0.22
+
+  '@solana/errors@5.5.1':
+    resolution: {integrity: sha512-vFO3p+S7HoyyrcAectnXbdsMfwUzY2zYFUc2DEe5BwpiE9J1IAxPBGjOWO6hL1bbYdBrlmjNx8DXCslqS+Kcmg==}
+    engines: {node: '>=20.18.0'}
+    hasBin: true
+    peerDependencies:
+      typescript: ^5.0.0
+    peerDependenciesMeta:
+      typescript:
+        optional: true
 
   '@solana/options@2.0.0-experimental.8618508':
     resolution: {integrity: sha512-fy/nIRAMC3QHvnKi63KEd86Xr/zFBVxNW4nEpVEU2OT0gCEKwHY4Z55YHf7XujhyuM3PNpiBKg/YYw5QlRU4vg==}
@@ -410,8 +442,11 @@ packages:
     resolution: {integrity: sha512-JBMGB0oR4lPttOZ5XiUGyvylwLQjt1CPJa6qQ5oM+MBCndfjz2TKKkw0eATlLLcYmq1jBVsNlJ2cD6ns2GR7lA==}
     engines: {node: '>=16'}
 
-  '@solana/web3.js@1.75.0':
-    resolution: {integrity: sha512-rHQgdo1EWfb+nPUpHe4O7i8qJPELHKNR5PAZRK+a7XxiykqOfbaAlPt5boDWAGPnYbSv0ziWZv5mq9DlFaQCxg==}
+  '@solana/web3.js@1.99.0':
+    resolution: {integrity: sha512-QZYQ2T1z6xWisoyALPq25i/QZTsRlM02BABtAsfaQ1p8wX4SdTfxrKTRue/ZZqrhNVh5oL7T/DUFiTS9DRgxow==}
+
+  '@swc/helpers@0.5.24':
+    resolution: {integrity: sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==}
 
   '@tensor-hq/tensor-common@1.2.4':
     resolution: {integrity: sha512-EH7LMt6aVMMSnZuBrAjx6RoinEiGtXzim7Ry8Aks+lafv+b/qzsBjxX0v4DsSo1aoi541WYtwTRxnCAYvrH6VQ==}
@@ -421,9 +456,6 @@ packages:
 
   '@tensor-hq/tensor-tests-common@0.4.0':
     resolution: {integrity: sha512-4DLkr3vrd/A9YLU7wL7cRTi5mwvIjBPnTN5TBIlhXrglPZC0/y1frUjo2FrVr680sjg7E+WSPtZaYAVMNPg+eg==}
-
-  '@tensor-oss/tensorswap-sdk@4.2.0':
-    resolution: {integrity: sha512-BFnTBL7FXD2GYzlqolHL8LLtG7lLZGtmPjU+5jcrH312mrOBVn4bjq5wPZ1nbh7nCHvcdWfafMFyJgFTnPk3gA==}
 
   '@tensor-oss/tensorswap-sdk@4.3.0':
     resolution: {integrity: sha512-6TWysojCDQRfH97Hq8N3vdaiU8lPVCpubAdCqrxdxX5GhWyHYuTOhS8Ytt/G/rWAUVN731FNwap87DkguBLS/Q==}
@@ -461,9 +493,6 @@ packages:
   '@types/node@12.20.55':
     resolution: {integrity: sha512-J8xLz7q2OFulZ2cyGTLE1TbbZcjpno7FaN6zdJNrgAdrJ+DZzh/uFR6YrTb4C+nXakvud8Q4+rbhoIWlYQbUFQ==}
 
-  '@types/node@18.15.11':
-    resolution: {integrity: sha512-E5Kwq2n4SbMzQOn6wnmBjuK9ouqlURrcZDVfbo9ftDDTFt3nk7ZKK4GMOzoYgnpQJKcxwQw+lGaBvvlMo0qN/Q==}
-
   '@types/node@18.16.1':
     resolution: {integrity: sha512-DZxSZWXxFfOlx7k7Rv4LAyiMroaxa3Ly/7OOzZO8cBNho0YzAi4qlbrx8W27JGqG57IgR/6J7r+nOJWw6kcvZA==}
 
@@ -479,17 +508,19 @@ packages:
   '@types/secp256k1@4.0.3':
     resolution: {integrity: sha512-Da66lEIFeIz9ltsdMZcpQvmrmmoqrfju8pm1BH8WbYjZSwUgCwXLb9C+9XYogwBITnbsSaMdVPb2ekf7TV+03w==}
 
+  '@types/uuid@10.0.0':
+    resolution: {integrity: sha512-7gqG38EyHgyP1S+7+xomFtL+ZNHcKv6DwNaCZmJmo1vgMugyF3TCnXVg4t1uk89mLNwnLtnY3TpOpCOyp1/xHQ==}
+
   '@types/ws@7.4.7':
     resolution: {integrity: sha512-JQbbmxZTZehdc2iszGKs5oC3NFnjeay7mtAWrdt7qNtAVK0g19muApzAy4bm9byz79xa2ZnO/BOBC2R8RC5Lww==}
+
+  '@types/ws@8.18.2':
+    resolution: {integrity: sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w==}
 
   '@wen-foundation/wen-new-standard@0.4.1-alpha':
     resolution: {integrity: sha512-QHBT7eDqwoTu5NpLU/J3Wq4EvPymuXA2y5XfsaDE1BnZVkHrNnlXQOKCLD125WdwJYafqy9cMRYG/P+I8Sjd2g==}
     peerDependencies:
       '@solana/web3.js': 2.0.0-preview.3
-
-  JSONStream@1.3.5:
-    resolution: {integrity: sha512-E+iruNOY8VV9s4JEbe1aNEm6MiszPRr/UfcHMz0TQh1BXSxHK+ASV1R6W4HpjBhSeS+54PIsAMCBmwD06LLsqQ==}
-    hasBin: true
 
   acorn-walk@8.2.0:
     resolution: {integrity: sha512-k+iyHEuPgSw6SbuDpGQM+06HQUa04DZ3o+F6CSzXMvvI5KMvnaEqXe+YVe555R9nn6GPt404fos4wcgpw12SDA==}
@@ -500,12 +531,12 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  agentkeepalive@4.3.0:
-    resolution: {integrity: sha512-7Epl1Blf4Sy37j4v9f9FjICCh4+KAQOyXgHEwlyBiAQLbhKdq/i2QQU3amQalS/wPhdPzDXPL5DMR5bkn+YeWg==}
+  agentkeepalive@4.6.0:
+    resolution: {integrity: sha512-kja8j7PjmncONqaTsB8fQ+wE2mSU2DJ9D4XKoJ5PFWIdRMa6SLSN1ff4mOr4jCbfRSsxR4keIiySJU0N9T5hIQ==}
     engines: {node: '>= 8.0.0'}
 
-  ansi-colors@4.1.1:
-    resolution: {integrity: sha512-JoX0apGbHaUJBNl6yF+p6JAFYZ666/hhCGKN5t9QFjbJQKUU/g8MNbFDbvfrgKXvI1QpZplPOnwIo99lX/AAmA==}
+  ansi-colors@4.1.3:
+    resolution: {integrity: sha512-/6w/C21Pm1A7aZitlI5Ni/2J6FFQN8i1Cvz3kHABAAbw93v/NlvKdVOqz7CCWz/3iv/JplRSEEZ83XION15ovw==}
     engines: {node: '>=6'}
 
   ansi-regex@5.0.1:
@@ -580,14 +611,11 @@ packages:
   bn.js@4.12.0:
     resolution: {integrity: sha512-c98Bf3tPniI+scsdk237ku1Dc3ujXQTSgyiPUDEOe7tRkhrqridvh8klBv0HCEso1OLOYcHuCv/cS6DNxKH+ZA==}
 
-  bn.js@5.2.1:
-    resolution: {integrity: sha512-eXRvHzWyYPBuB4NBy0cmYQjGitUrtqwbvlzP3G6VFnNRbsZQIxQ10PbKKHt8gZ/HW/D/747aDl+QkDqg3KQLMQ==}
+  bn.js@5.2.5:
+    resolution: {integrity: sha512-Vq886eXykuP5E6HcKSSStP3bJgrE6In5WKxVUvJ8XGpWWYs2xZHWqUwzCtGgEtBcxyd57KBFDPFoUfNzdaHCNg==}
 
   borsh@0.7.0:
     resolution: {integrity: sha512-CLCsZGIBCFnPtkNnieW/a8wmreDmfUtjU2m9yHrzPXIlNbqVs0AQrSatSG6vdNYUqdc83tkQi2eHfF98ubzQLA==}
-
-  brace-expansion@1.1.11:
-    resolution: {integrity: sha512-iCuPHDFgrHX7H2vEI/5xpz07zSHB00TpugqhmYtVmMO6518mCuRMoOYFldEBl0g187ufozdaHgWKcYFb61qGiA==}
 
   brace-expansion@2.0.1:
     resolution: {integrity: sha512-XnAIvQ8eM+kC6aULx6wuQiwVsnzsi9d3WxzV3FpWTGA19F621kwdbsAcFKXgKUHZWsy+mY6iL1sHTxWEFCytDA==}
@@ -651,6 +679,10 @@ packages:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
     engines: {node: '>=10'}
 
+  chalk@5.6.2:
+    resolution: {integrity: sha512-7NzBL0rN6fMUW+f7A6Io4h40qQlG+xGmtMxfbnH/K7TAtt8JQWVQK+6g0UXKMeVJoyV5EkkNsErQ8pVD3bLHbA==}
+    engines: {node: ^12.17.0 || ^14.13 || >=16.0.0}
+
   check-error@1.0.2:
     resolution: {integrity: sha512-BrgHpW9NURQgzoNyjfq0Wu6VFO6D7IZEmJNdtgNqpzGG8RuNFHt2jQxWlAs4HMe119chBnv+34syEZtc6IhLtA==}
 
@@ -675,11 +707,12 @@ packages:
     resolution: {integrity: sha512-FQN4MRfuJeHf7cBbBMJFXhKSDq+2kAArBlmRBvcvFE5BB1HZKXtSFASDhdlz9zOYwxh8lDdnvmMOe/+5cdoEdg==}
     engines: {node: '>= 0.8'}
 
+  commander@14.0.2:
+    resolution: {integrity: sha512-TywoWNNRbhoD0BXs1P3ZEScW8W5iKrnbithIl0YH+uCmBd0QpPOA8yc82DS3BIE5Ma6FnBVUsJ7wVUDz4dvOWQ==}
+    engines: {node: '>=20'}
+
   commander@2.20.3:
     resolution: {integrity: sha512-GpVkmM8vF2vQUkj2LvZmD35JxeJOLCwJ9cUkugyk2nuhbv3+mJvpLYYt+0+USMxE+oj+ey/lJEnhZw75x/OMcQ==}
-
-  concat-map@0.0.1:
-    resolution: {integrity: sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==}
 
   create-hash@1.2.0:
     resolution: {integrity: sha512-z00bCGNHDG8mHAkP7CtT1qVu+bFQUPjYq/4Iv3C3kWjTFV10zIjfSoeqXo9Asws8gwSHDGj/hl2u4OGIjapeCg==}
@@ -697,16 +730,21 @@ packages:
     resolution: {integrity: sha512-lyAZ0EMyjDkVvz8WOeVnuCPvKVBXcMv1l5SVqO1yC7PzTwrD/pPje/BIRbWhMoPe436U+Y2nD7f5bFx0kt+Sbg==}
     engines: {node: '>=8'}
 
-  crypto-js@3.3.0:
-    resolution: {integrity: sha512-DIT51nX0dCfKltpRiXV+/TVZq+Qq2NgF4644+K7Ttnla7zEzqc+kjJyiB96BHNyUTBxyjzRcZYpUdZa+QAqi6Q==}
-    deprecated: Active development of CryptoJS has been discontinued. This library is no longer maintained.
-
   crypto-js@4.2.0:
     resolution: {integrity: sha512-KALDyEYgpY+Rlob/iriUtjV6d5Eq+Y191A5g4UqLAi8CyGP9N1+FdVbkc1SxKc2r4YAYqG8JzO2KGL+AizD70Q==}
     deprecated: Active development of CryptoJS has been discontinued. This library is no longer maintained.
 
   debug@4.3.4:
     resolution: {integrity: sha512-PRWFHuSU3eDtQJPvnNY7Jcket1j0t5OuOsFzPPzsekD52Zl8qUfFIPEiswXqIvHWGVHOgX+7G/vCNNhehwxfkQ==}
+    engines: {node: '>=6.0'}
+    peerDependencies:
+      supports-color: '*'
+    peerDependenciesMeta:
+      supports-color:
+        optional: true
+
+  debug@4.4.3:
+    resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==}
     engines: {node: '>=6.0'}
     peerDependencies:
       supports-color: '*'
@@ -730,10 +768,6 @@ packages:
     resolution: {integrity: sha512-ZySD7Nf91aLB0RxL4KGrKHBXl7Eds1DAmEdcoVawXnLD7SDhpNgtuII2aAkg7a7QS41jxPSZ17p4VdGnMHk3MQ==}
     engines: {node: '>=0.4.0'}
 
-  depd@2.0.0:
-    resolution: {integrity: sha512-g7nH6P6dyDioJogAAGprGpCtVImJhpPk/roCzdb3fIh61/s/nPsfR6onyMwkCAR/OlC3yBC0lESvUoQEAssIrw==}
-    engines: {node: '>= 0.8'}
-
   diff@3.5.0:
     resolution: {integrity: sha512-A46qtFgd+g7pDZinpnwiRJtxbC1hpgf0uzP3iG89scHk0AUC7A1TGxf5OiiOUv/JMZR8GOt8hL900hV0bOy5xA==}
     engines: {node: '>=0.3.1'}
@@ -742,8 +776,8 @@ packages:
     resolution: {integrity: sha512-58lmxKSA4BNyLz+HHMUzlOEpg09FV+ev6ZMe3vJihgdxzgcwZ8VoEEPmALCZG9LmqfVoNMMKpttIYTVG6uDY7A==}
     engines: {node: '>=0.3.1'}
 
-  diff@5.0.0:
-    resolution: {integrity: sha512-/VTCrvm5Z0JGty/BWHljh+BAiw3IK+2j87NGMu8Nwc/f48WoDAC395uomO9ZD117ZOBaHmkX1oyLvkVM/aIT3w==}
+  diff@5.2.2:
+    resolution: {integrity: sha512-vtcDfH3TOjP8UekytvnHH1o1P4FcUdt4eQ1Y+Abap1tk/OB2MWQvcwS2ClCd1zuIhc3JKOx6p3kod8Vfys3E+A==}
     engines: {node: '>=0.3.1'}
 
   dot-case@3.0.4:
@@ -792,6 +826,9 @@ packages:
 
   eventemitter3@4.0.7:
     resolution: {integrity: sha512-8guHBZCwKnFhYdHr2ysuRWErTwhoN2X8XELRlrRwpmfeY2jjuUN4taQMsULKUVo1K4DvZl+0pgfyoysHxvmvEw==}
+
+  eventemitter3@5.0.4:
+    resolution: {integrity: sha512-mlsTRyGaPBjPedk6Bvw+aqbsXDtoAyAzm5MO7JgU+yVRyMQ5O8bD4Kcci7BS85f93veegeCPkL8R4GLClnjLFw==}
 
   evp_bytestokey@1.0.3:
     resolution: {integrity: sha512-/f2Go4TognH/KvCISP7OUsHn85hT9nUkxxA9BEWxFn+Oj9o8ZNLm/40hdlgSLyuOimsrTKLUMEorQexp/aPQeA==}
@@ -856,8 +893,9 @@ packages:
     resolution: {integrity: sha512-AOIgSQCepiJYwP3ARnGx+5VnTu2HBYdzbGP45eLw1vr3zB3vZLeyed1sC9hnbcOc9/SrMyM5RPQrkGz4aS9Zow==}
     engines: {node: '>= 6'}
 
-  glob@7.2.0:
-    resolution: {integrity: sha512-lmLf6gtyrPq8tTjSmrO94wBeQbFR3HbLHbuyD69wuyQkImp2hWqMGB47OX65FBkPffO641IP9jWa1z4ivqG26Q==}
+  glob@8.1.0:
+    resolution: {integrity: sha512-r8hpEjiQEYlF2QU0df3dS+nxxSIreXQS1qRhMJM0Q5NDdR386C7jb7Hwwod8Fgiuex+k0GFjgft18yvxm5XoCQ==}
+    engines: {node: '>=12'}
     deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   has-flag@4.0.0:
@@ -928,8 +966,8 @@ packages:
     peerDependencies:
       ws: '*'
 
-  jayson@3.7.0:
-    resolution: {integrity: sha512-tfy39KJMrrXJ+mFcMpxwBvFDetS8LAID93+rycFglIQM4kl3uNR3W4lBLE/FFhsoUCEox5Dt2adVpDm/XtebbQ==}
+  jayson@4.3.0:
+    resolution: {integrity: sha512-AauzHcUcqs8OBnCHOkJY280VaTiCm57AbuO7lqzcw7JapGj50BisE3xhksye4zlTSR1+1tAz67wLTl8tEH1obQ==}
     engines: {node: '>=8'}
     hasBin: true
 
@@ -953,10 +991,6 @@ packages:
     resolution: {integrity: sha512-g1MWMLBiz8FKi1e4w0UyVL3w+iJceWAFBAaBnnGKOpNa5f8TLktkbre1+s6oICydWAm+HRUGTmI+//xv2hvXYA==}
     hasBin: true
 
-  jsonparse@1.3.1:
-    resolution: {integrity: sha512-POQXvpdL69+CluYsillJ7SUhKvytYjW9vG/GKpnf+xP8UWgYEM/RaMzHHofbALDiKbbP1W8UEYmgGl39WkPZsg==}
-    engines: {'0': node >= 0.2.0}
-
   keccak256@1.0.6:
     resolution: {integrity: sha512-8GLiM01PkdJVGUhR1e6M/AvWnSqYS0HaERI+K/QtStGDGlSTx2B1zTqZk4Zlqu5TxHJNTxWAdP9Y+WI50OApUw==}
 
@@ -971,9 +1005,6 @@ packages:
   locate-path@6.0.0:
     resolution: {integrity: sha512-iPZK6eYjbxRu3uB4/WZ3EsEIMJFMqAoopl3R+zuq0UjcAm/MO6KCweDgPfP3elTztoKP3KtnVHxTn2NHBSDVUw==}
     engines: {node: '>=10'}
-
-  lodash@4.17.21:
-    resolution: {integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==}
 
   log-symbols@4.1.0:
     resolution: {integrity: sha512-8XPvpAA8uyhfteu8pIvQxpJZ7SYYdpUivZpGy6sFsBuKRY/7rQGavedeB8aK+Zkyq6upMFVL/9AW6vOYzfRyLg==}
@@ -995,12 +1026,12 @@ packages:
   md5.js@1.3.5:
     resolution: {integrity: sha512-xitP+WxNPcTTOgnTJcrhM0xvdPepipPSf3I8EIpGKeFLjt3PlJLIDG3u8EX53ZIubkb+5U2+3rELYpEhHhzdkg==}
 
-  merkletreejs@0.3.10:
-    resolution: {integrity: sha512-lin42tKfRdkW+6iE5pjtQ9BnH+1Hk3sJ5Fn9hUUSjcXRcJbSISHgPCfYvMNEXiNqZPhz/TyRPEV30qgnujsQ7A==}
-    engines: {node: '>= 7.6.0'}
-
   merkletreejs@0.3.11:
     resolution: {integrity: sha512-LJKTl4iVNTndhL+3Uz/tfkjD0klIWsHlUzgtuNnNrsf7bAlXR30m+xYB7lHr5Z/l6e/yAIsr26Dabx6Buo4VGQ==}
+    engines: {node: '>= 7.6.0'}
+
+  merkletreejs@0.4.1:
+    resolution: {integrity: sha512-W2VSHeGTdAnWtedee+pgGn7SHvncMdINnMeHAaXrfarSaMNLff/pm7RCr/QXYxN6XzJFgJZY+28ejO0lAosW4A==}
     engines: {node: '>= 7.6.0'}
 
   mime-db@1.52.0:
@@ -1017,11 +1048,8 @@ packages:
   minimalistic-crypto-utils@1.0.1:
     resolution: {integrity: sha512-JIYlbt6g8i5jKfJ3xz7rF0LXmv2TkDxBLUkiBeZ7bAx4GnnNMr8xFpGnOxn6GhTEHx3SjRrZEoU+j04prX1ktg==}
 
-  minimatch@3.1.2:
-    resolution: {integrity: sha512-J7p63hRiAjw1NDEww1W7i37+ByIrOWO5XQQAzZ3VOcL0PNybwpfmV/N05zFAzwQ9USyEcX6t3UO+K5aqBQOIHw==}
-
-  minimatch@5.0.1:
-    resolution: {integrity: sha512-nLDxIFRyhDblz3qMuq+SoRZED4+miJ/G+tdDrjkkkRnjAsBexeGpgjLEQ0blJy7rHhR2b93rhQY4SvyWu9v03g==}
+  minimatch@5.1.9:
+    resolution: {integrity: sha512-7o1wEA2RyMP7Iu7GNba9vc0RWWGACJOCZBJX2GJWip0ikV+wcOsgVuY9uE8CPiyQhkGFSlhuSkZPavN7u1c2Fw==}
     engines: {node: '>=10'}
 
   minimist@1.2.8:
@@ -1031,8 +1059,8 @@ packages:
     resolution: {integrity: sha512-FP+p8RB8OWpF3YZBCrP5gtADmtXApB5AMLn+vdyA+PyxCjrCs00mjyUozssO33cwDeT3wNGdLxJ5M//YqtHAJw==}
     hasBin: true
 
-  mocha@10.2.0:
-    resolution: {integrity: sha512-IDY7fl/BecMwFHzoqF2sg/SHHANeBoMMXFlS9r0OXKDssYE1M5O43wUY/9BVPeIvfH2zmEbBfseqN9gBQZzXkg==}
+  mocha@10.8.2:
+    resolution: {integrity: sha512-VZlYo/WE8t1tstuRmqgeyBgCbJc/lEdopaa+axcKzTBJ+UIdlAB9XnmvTCAH4pwR4ElNInaedhEBmZD8iCSVEg==}
     engines: {node: '>= 14.0.0'}
     hasBin: true
 
@@ -1041,11 +1069,6 @@ packages:
 
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
-
-  nanoid@3.3.3:
-    resolution: {integrity: sha512-p1sjXuopFs0xg+fPASzQ28agW1oHD7xDsd9Xkf3T15H3c/cifrFHVwrh74PdoklAPi+i7MdRsE47vm2r6JoB+w==}
-    engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
-    hasBin: true
 
   no-case@3.0.4:
     resolution: {integrity: sha512-fgAN3jGAh+RoxUGZHTSOLJIqUc2wmoBwGR4tbpNAKmmovFoWq0OdRkb0VkldReO2a2iBT/OEulG9XSUc10r3zg==}
@@ -1064,6 +1087,15 @@ packages:
 
   node-fetch@2.6.9:
     resolution: {integrity: sha512-DJm/CJkZkRjKKj4Zi4BsKVZh3ValV5IR5s7LVZnW+6YMh0W1BfNA8XSs6DLMGYlId5F3KnA70uu2qepcR08Qqg==}
+    engines: {node: 4.x || >=6.0.0}
+    peerDependencies:
+      encoding: ^0.1.0
+    peerDependenciesMeta:
+      encoding:
+        optional: true
+
+  node-fetch@2.7.0:
+    resolution: {integrity: sha512-c4FRfUm/dbcWZ7U+1Wq0AwCyFL+3nt2bEw05wfxSz+DWpWsitgmSgYmy2dQdWyKC1694ELPqMs/YzUSNozLt8A==}
     engines: {node: 4.x || >=6.0.0}
     peerDependencies:
       encoding: ^0.1.0
@@ -1100,10 +1132,6 @@ packages:
   path-exists@4.0.0:
     resolution: {integrity: sha512-ak9Qy5Q7jYb2Wwcey5Fpvg2KoAc/ZIhLSLOSBmRmygPsGwkVVt0fZa0qrtMz+m6tJTAHfZQ8FnmB4MG4LWy7/w==}
     engines: {node: '>=8'}
-
-  path-is-absolute@1.0.1:
-    resolution: {integrity: sha512-AVbw3UJ2e9bq64vSaS9Am0fje1Pa8pbGqTTsmXfaIiMpnr5DlDhfJOuLj9Sf95ZPVDAUerDfEk88MPmPe7UCQg==}
-    engines: {node: '>=0.10.0'}
 
   pathval@1.1.1:
     resolution: {integrity: sha512-Dp6zGqpTdETdR63lehJYPeIOqpiNBNtc7BpWSLrOje7UaIsE5aY92r/AunQA7rsXvet3lrJ3JnZX29UPTKXyKQ==}
@@ -1158,8 +1186,8 @@ packages:
     resolution: {integrity: sha512-d5gdPmgQ0Z+AklL2NVXr/IoSjNZFfTVvQWzL/AM2AOcSzYP2xjlb0AC8YyCLc41MSNf6P6QVtjgPdmVtzb+4lQ==}
     hasBin: true
 
-  rpc-websockets@7.5.1:
-    resolution: {integrity: sha512-kGFkeTsmd37pHPMaHIgN1LVKXMi0JD782v4Ds9ZKtLlwdTKjn+CxM9A9/gLT2LaOuEcEFGL98h1QWQtlOIdW0w==}
+  rpc-websockets@9.3.9:
+    resolution: {integrity: sha512-2iQDaTB4g5fDB2ihrTFSJSibCEuxaRi1q7qTW7ZO9/M5/TC+ToHA4D9/ffNLEbAoHNNrcdeP05oATNk44SKZXA==}
 
   safe-buffer@5.2.1:
     resolution: {integrity: sha512-rp3So07KcdmmKbGvgaNxQSJr7bGVSVk5S9Eq1F+ppbRo70+YeaDxkw5Dd8NPN+GD6bjnYm2VuPuCXmpuYvmCXQ==}
@@ -1175,8 +1203,8 @@ packages:
     resolution: {integrity: sha512-O4OZEaNtkMd/K0i6js9SL+gqy0ZCBMgUvlSqHKi4IBdjhe7wB8pwztUk1BbZ1fmrvpwFrPbHzqd2w5pTcJH6LA==}
     engines: {node: '>=0.8.0'}
 
-  serialize-javascript@6.0.0:
-    resolution: {integrity: sha512-Qr3TosvguFt8ePWqsvRfrKyQXIiW+nGbYpy8XK24NQHE83caxWt+mIymTT19DGFbNWNLfEwsrkSmN64lVWB9ag==}
+  serialize-javascript@6.0.2:
+    resolution: {integrity: sha512-Saa1xPByTTq2gdeFZYLLo+RFE35NHZkAbqZeWNd3BpzppeVisAqpDjcp8dyf6uIvEqJRd46jemmyA4iFIeVk8g==}
 
   setimmediate@1.0.5:
     resolution: {integrity: sha512-MATJdZp8sLqDl/68LfQmbP8zKPLQNV6BIZoIgrscFDQ+RsvK/BxeDQOgyxKKoh0y/8h3BqVFnCqQ/gd+reiIXA==}
@@ -1194,6 +1222,12 @@ packages:
   source-map@0.6.1:
     resolution: {integrity: sha512-UjgapumWlbMhkBgzT7Ykc5YXUT46F0iKu8SGXq0bcwP5dz/h0Plj6enJqjz1Zbq2l5WaqYnrVbwWOWMyF3F47g==}
     engines: {node: '>=0.10.0'}
+
+  stream-chain@2.2.5:
+    resolution: {integrity: sha512-1TJmBx6aSWqZ4tx7aTpBDXK0/e2hhcNSTV8+CbFJtDjbb+I1mZ8lHit0Grw9GRT+6JbIrrDd8esncgBi8aBXGA==}
+
+  stream-json@1.9.1:
+    resolution: {integrity: sha512-uWkjJ+2Nt/LO9Z/JyKZbMusL8Dkh97uUBTv3AJQ74y07lVahLY4eEFsPsE97pxYBwr8nnjMAIch5eqI0gPShyw==}
 
   string-width@4.2.3:
     resolution: {integrity: sha512-wKyQRQpjJ0sIp62ErSZdGsjMJWsap5oRNihHhu6G7JVO/9jIB6UyevL+tXuOqrng8j/cxKTWyWUwvSTriiZz/g==}
@@ -1218,11 +1252,12 @@ packages:
     resolution: {integrity: sha512-6fPc+R4ihwqP6N/aIv2f1gMH8lOVtWQHoqC4yK6oSDVVocumAsfCqjkXnqiYMhmMwS/mEHLp7Vehlt3ql6lEig==}
     engines: {node: '>=8'}
 
-  superstruct@0.14.2:
-    resolution: {integrity: sha512-nPewA6m9mR3d6k7WkZ8N8zpTWfenFH3q9pA2PkuiZxINr9DKB2+40wEQf0ixn8VaGuJ78AB6iWOtStI+/4FKZQ==}
-
   superstruct@0.15.5:
     resolution: {integrity: sha512-4AOeU+P5UuE/4nOUkmcQdW5y7i9ndt1cQd/3iUe+LTz3RxESf/W/5lg4B74HbDMMv8PHnPnGCQFH45kBcrQYoQ==}
+
+  superstruct@2.0.2:
+    resolution: {integrity: sha512-uV+TFRZdXsqXTL2pRvujROjdZQ4RAlBUS5BTh9IGm+jTqQntYThciG/qu57Gs69yjnVUSqdxF9YLmSnpupBW9A==}
+    engines: {node: '>=14.0.0'}
 
   supports-color@7.2.0:
     resolution: {integrity: sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw==}
@@ -1234,9 +1269,6 @@ packages:
 
   text-encoding-utf-8@1.0.2:
     resolution: {integrity: sha512-8bw4MY9WjdsD2aMtO0OzOCY3pXGYNx2d2FfHRVUKkiCPDWjKuOlhLVASS+pD7VkLTVjW268LYJHwsnPFlBpbAg==}
-
-  through@2.3.8:
-    resolution: {integrity: sha512-w89qg7PI8wAdvX60bMDP+bFoD5Dvhm9oLheFp5O4a2QF0cSBGsBX4qZmadPMvVqlLJBBci+WqGGOAPvcDeNSVg==}
 
   tiny-invariant@1.3.1:
     resolution: {integrity: sha512-AD5ih2NlSssTCwsMznbvwMZpJ1cbhkGd2uueNxzv2jDlEeZdU04JQfRnggJQ8DrcVBGjAsCKwFBbDlVNtEMlzw==}
@@ -1299,8 +1331,8 @@ packages:
     engines: {node: '>=4.2.0'}
     hasBin: true
 
-  utf-8-validate@5.0.10:
-    resolution: {integrity: sha512-Z6czzLq4u8fPOyx7TU6X3dvUZVvoJmxSQ+IcrlmagKhilxlhZgxPK6C5Jqbkw1IDUmFTM+cz9QDnnLTwDz/2gQ==}
+  utf-8-validate@6.1.0:
+    resolution: {integrity: sha512-+VqK0s7hdUuvL95ExzfqCqvsuA2A+3KzNYibPeeDnGU9L5onk8CY5/H30kCHLpVMzEh6HV9Dv8uw+E+Mz4X/dA==}
     engines: {node: '>=6.14.2'}
 
   utf8@3.0.0:
@@ -1308,6 +1340,10 @@ packages:
 
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
+
+  uuid@14.0.3:
+    resolution: {integrity: sha512-Sc5u1VVln93y1Xnz4R+CunOZc7R9LUcTmhj7Rc7Eg3HVcf7rVn2FOoa812fe0W8p3jD7xeoGSYbfqCGGH2B6xw==}
+    hasBin: true
 
   uuid@8.3.2:
     resolution: {integrity: sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==}
@@ -1327,8 +1363,8 @@ packages:
   whatwg-url@5.0.0:
     resolution: {integrity: sha512-saE57nupxk6v3HY35+jzBwYa0rKSy0XR8JSxZPwgLr7ys0IBzhGviA1/TUGJLmSVqs8pb9AnvICXEuOHLprYTw==}
 
-  workerpool@6.2.1:
-    resolution: {integrity: sha512-ILEIE97kDZvF9Wb9f6h5aXK4swSlKGUcOEGiIYb2OOu/IrDU9iwj0fD//SsA6E5ibwJxpEvhullJY4Sl4GcpAw==}
+  workerpool@6.5.1:
+    resolution: {integrity: sha512-Fs4dNYcsdpYSAfVxhnl1L5zTksjvOJxtC5hzMNl+1t9B8hTJTdKDyZ5ju7ztgPy+ft9tBFXoOlDNiOT9WUXZlA==}
 
   wrap-ansi@7.0.0:
     resolution: {integrity: sha512-YVGIj2kamLSTxw6NsZjoBxfSwsn0ycdesmc4p+Q21c5zPuZ1pl+NfxVdxPtdHvmNVOQ6XSYG4AUtyt/Fi7D16Q==}
@@ -1337,8 +1373,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@7.5.9:
-    resolution: {integrity: sha512-F+P9Jil7UiSKSkppIiD94dN07AwvFixvLIj1Og1Rl9GGMuNipJnV9JzjD6XuqmAeiswGvUmNLjr5cFuXwNS77Q==}
+  ws@7.5.15:
+    resolution: {integrity: sha512-BJnqpJuX9+Jc4vWQXoqKT7rjr5k5kc6PfFjtc8MeMgZGRaEBVcMwOpXqh5JIfSnm27PDlllxHggyUvB8CSMM1g==}
     engines: {node: '>=8.3.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -1363,10 +1399,6 @@ packages:
 
   y18n@5.0.8:
     resolution: {integrity: sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA==}
-    engines: {node: '>=10'}
-
-  yargs-parser@20.2.4:
-    resolution: {integrity: sha512-WOkpgNhPTlE73h4VFAFsOnomJVaovO8VqLDzy5saChRBFQFBoMYirowyW+Q9HB4HFF4Z7VZTiG3iSzJJA29yRA==}
     engines: {node: '>=10'}
 
   yargs-parser@20.2.9:
@@ -1399,12 +1431,14 @@ snapshots:
     dependencies:
       regenerator-runtime: 0.13.11
 
-  '@coral-xyz/anchor@0.26.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@babel/runtime@7.29.17': {}
+
+  '@coral-xyz/anchor@0.26.0(bufferutil@4.0.7)(typescript@4.9.5)':
     dependencies:
-      '@coral-xyz/borsh': 0.26.0(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@coral-xyz/borsh': 0.26.0(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       base64-js: 1.5.1
-      bn.js: 5.2.1
+      bn.js: 5.2.5
       bs58: 4.0.1
       buffer-layout: 1.2.2
       camelcase: 6.3.0
@@ -1419,15 +1453,15 @@ snapshots:
     transitivePeerDependencies:
       - bufferutil
       - encoding
-      - supports-color
+      - typescript
       - utf-8-validate
 
-  '@coral-xyz/anchor@0.29.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@coral-xyz/anchor@0.29.0(bufferutil@4.0.7)(typescript@4.9.5)':
     dependencies:
-      '@coral-xyz/borsh': 0.29.0(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))
+      '@coral-xyz/borsh': 0.29.0(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))
       '@noble/hashes': 1.3.3
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      bn.js: 5.2.1
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
+      bn.js: 5.2.5
       bs58: 4.0.1
       buffer-layout: 1.2.2
       camelcase: 6.3.0
@@ -1441,19 +1475,19 @@ snapshots:
     transitivePeerDependencies:
       - bufferutil
       - encoding
-      - supports-color
+      - typescript
       - utf-8-validate
 
-  '@coral-xyz/borsh@0.26.0(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))':
+  '@coral-xyz/borsh@0.26.0(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))':
     dependencies:
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      bn.js: 5.2.1
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
+      bn.js: 5.2.5
       buffer-layout: 1.2.2
 
-  '@coral-xyz/borsh@0.29.0(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))':
+  '@coral-xyz/borsh@0.29.0(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))':
     dependencies:
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      bn.js: 5.2.1
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
+      bn.js: 5.2.5
       buffer-layout: 1.2.2
 
   '@cspotcode/source-map-support@0.8.1':
@@ -1469,34 +1503,36 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.1
       '@jridgewell/sourcemap-codec': 1.4.15
 
-  '@metaplex-foundation/beet-solana@0.3.1(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@metaplex-foundation/beet-solana@0.3.1(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)':
     dependencies:
       '@metaplex-foundation/beet': 0.7.1(supports-color@8.1.1)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       bs58: 5.0.0
       debug: 4.3.4(supports-color@8.1.1)
     transitivePeerDependencies:
       - bufferutil
       - encoding
       - supports-color
+      - typescript
       - utf-8-validate
 
-  '@metaplex-foundation/beet-solana@0.4.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@metaplex-foundation/beet-solana@0.4.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)':
     dependencies:
       '@metaplex-foundation/beet': 0.7.1(supports-color@8.1.1)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       bs58: 5.0.0
       debug: 4.3.4(supports-color@8.1.1)
     transitivePeerDependencies:
       - bufferutil
       - encoding
       - supports-color
+      - typescript
       - utf-8-validate
 
   '@metaplex-foundation/beet@0.6.1(supports-color@8.1.1)':
     dependencies:
       ansicolors: 0.3.2
-      bn.js: 5.2.1
+      bn.js: 5.2.5
       debug: 4.3.4(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
@@ -1504,57 +1540,60 @@ snapshots:
   '@metaplex-foundation/beet@0.7.1(supports-color@8.1.1)':
     dependencies:
       ansicolors: 0.3.2
-      bn.js: 5.2.1
+      bn.js: 5.2.5
       debug: 4.3.4(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
   '@metaplex-foundation/cusper@0.0.2': {}
 
-  '@metaplex-foundation/mpl-auction-house@2.5.1(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@metaplex-foundation/mpl-auction-house@2.5.1(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)':
     dependencies:
       '@metaplex-foundation/beet': 0.6.1(supports-color@8.1.1)
-      '@metaplex-foundation/beet-solana': 0.3.1(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@metaplex-foundation/beet-solana': 0.3.1(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
       '@metaplex-foundation/cusper': 0.0.2
-      '@solana/spl-token': 0.3.7(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      bn.js: 5.2.1
+      '@solana/spl-token': 0.3.7(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(typescript@4.9.5)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
+      bn.js: 5.2.5
     transitivePeerDependencies:
       - bufferutil
       - encoding
       - supports-color
+      - typescript
       - utf-8-validate
 
-  '@metaplex-foundation/mpl-bubblegum@0.7.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@metaplex-foundation/mpl-bubblegum@0.7.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)':
     dependencies:
       '@metaplex-foundation/beet': 0.7.1(supports-color@8.1.1)
-      '@metaplex-foundation/beet-solana': 0.4.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@metaplex-foundation/beet-solana': 0.4.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
       '@metaplex-foundation/cusper': 0.0.2
-      '@metaplex-foundation/mpl-token-metadata': 2.9.1(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/spl-account-compression': 0.1.7(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/spl-token': 0.1.8(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@metaplex-foundation/mpl-token-metadata': 2.13.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
+      '@solana/spl-account-compression': 0.1.7(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
+      '@solana/spl-token': 0.1.8(bufferutil@4.0.7)(typescript@4.9.5)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       js-sha3: 0.8.0
     transitivePeerDependencies:
       - bufferutil
       - encoding
       - supports-color
+      - typescript
       - utf-8-validate
 
-  '@metaplex-foundation/mpl-bubblegum@0.8.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@metaplex-foundation/mpl-bubblegum@0.8.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)':
     dependencies:
       '@metaplex-foundation/beet': 0.7.1(supports-color@8.1.1)
-      '@metaplex-foundation/beet-solana': 0.4.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@metaplex-foundation/beet-solana': 0.4.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
       '@metaplex-foundation/cusper': 0.0.2
-      '@metaplex-foundation/mpl-token-metadata': 2.9.1(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/spl-account-compression': 0.1.7(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/spl-token': 0.1.8(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@metaplex-foundation/mpl-token-metadata': 2.13.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
+      '@solana/spl-account-compression': 0.1.7(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
+      '@solana/spl-token': 0.1.8(bufferutil@4.0.7)(typescript@4.9.5)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       js-sha3: 0.8.0
     transitivePeerDependencies:
       - bufferutil
       - encoding
       - supports-color
+      - typescript
       - utf-8-validate
 
   '@metaplex-foundation/mpl-core@0.4.3(@metaplex-foundation/umi@0.8.10)(@noble/hashes@1.3.3)':
@@ -1567,52 +1606,38 @@ snapshots:
       '@metaplex-foundation/umi': 0.8.10
       '@msgpack/msgpack': 2.8.0
 
-  '@metaplex-foundation/mpl-token-metadata@2.13.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@metaplex-foundation/mpl-token-metadata@2.13.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)':
     dependencies:
       '@metaplex-foundation/beet': 0.7.1(supports-color@8.1.1)
-      '@metaplex-foundation/beet-solana': 0.4.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@metaplex-foundation/beet-solana': 0.4.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
       '@metaplex-foundation/cusper': 0.0.2
-      '@solana/spl-token': 0.3.7(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      bn.js: 5.2.1
+      '@solana/spl-token': 0.3.7(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(typescript@4.9.5)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
+      bn.js: 5.2.5
       debug: 4.3.4(supports-color@8.1.1)
     transitivePeerDependencies:
       - bufferutil
       - encoding
       - supports-color
-      - utf-8-validate
-
-  '@metaplex-foundation/mpl-token-metadata@2.9.1(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
-    dependencies:
-      '@metaplex-foundation/beet': 0.7.1(supports-color@8.1.1)
-      '@metaplex-foundation/beet-solana': 0.4.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@metaplex-foundation/cusper': 0.0.2
-      '@solana/spl-token': 0.3.7(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      bn.js: 5.2.1
-      debug: 4.3.4(supports-color@8.1.1)
-    transitivePeerDependencies:
-      - bufferutil
-      - encoding
-      - supports-color
+      - typescript
       - utf-8-validate
 
   '@metaplex-foundation/mpl-toolbox@0.9.4(@metaplex-foundation/umi@0.8.10)':
     dependencies:
       '@metaplex-foundation/umi': 0.8.10
 
-  '@metaplex-foundation/umi-bundle-defaults@0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))':
+  '@metaplex-foundation/umi-bundle-defaults@0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))':
     dependencies:
       '@metaplex-foundation/umi': 0.8.10
       '@metaplex-foundation/umi-downloader-http': 0.8.10(@metaplex-foundation/umi@0.8.10)
-      '@metaplex-foundation/umi-eddsa-web3js': 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))
+      '@metaplex-foundation/umi-eddsa-web3js': 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))
       '@metaplex-foundation/umi-http-fetch': 0.8.10(@metaplex-foundation/umi@0.8.10)
       '@metaplex-foundation/umi-program-repository': 0.8.10(@metaplex-foundation/umi@0.8.10)
       '@metaplex-foundation/umi-rpc-chunk-get-accounts': 0.8.10(@metaplex-foundation/umi@0.8.10)
-      '@metaplex-foundation/umi-rpc-web3js': 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))
+      '@metaplex-foundation/umi-rpc-web3js': 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))
       '@metaplex-foundation/umi-serializer-data-view': 0.8.10(@metaplex-foundation/umi@0.8.10)
-      '@metaplex-foundation/umi-transaction-factory-web3js': 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@metaplex-foundation/umi-transaction-factory-web3js': 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
     transitivePeerDependencies:
       - encoding
 
@@ -1620,12 +1645,12 @@ snapshots:
     dependencies:
       '@metaplex-foundation/umi': 0.8.10
 
-  '@metaplex-foundation/umi-eddsa-web3js@0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))':
+  '@metaplex-foundation/umi-eddsa-web3js@0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))':
     dependencies:
       '@metaplex-foundation/umi': 0.8.10
-      '@metaplex-foundation/umi-web3js-adapters': 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))
+      '@metaplex-foundation/umi-web3js-adapters': 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))
       '@noble/curves': 1.3.0
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
 
   '@metaplex-foundation/umi-http-fetch@0.8.10(@metaplex-foundation/umi@0.8.10)':
     dependencies:
@@ -1648,17 +1673,17 @@ snapshots:
     dependencies:
       '@metaplex-foundation/umi': 0.8.10
 
-  '@metaplex-foundation/umi-rpc-web3js@0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))':
+  '@metaplex-foundation/umi-rpc-web3js@0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))':
     dependencies:
       '@metaplex-foundation/umi': 0.8.10
-      '@metaplex-foundation/umi-web3js-adapters': 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@metaplex-foundation/umi-web3js-adapters': 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
 
-  '@metaplex-foundation/umi-rpc-web3js@0.9.1(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))':
+  '@metaplex-foundation/umi-rpc-web3js@0.9.1(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))':
     dependencies:
       '@metaplex-foundation/umi': 0.8.10
-      '@metaplex-foundation/umi-web3js-adapters': 0.9.1(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@metaplex-foundation/umi-web3js-adapters': 0.9.1(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
 
   '@metaplex-foundation/umi-serializer-data-view@0.8.10(@metaplex-foundation/umi@0.8.10)':
     dependencies:
@@ -1682,22 +1707,22 @@ snapshots:
       '@metaplex-foundation/umi-serializers-encodings': 0.8.9
       '@metaplex-foundation/umi-serializers-numbers': 0.8.9
 
-  '@metaplex-foundation/umi-transaction-factory-web3js@0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))':
+  '@metaplex-foundation/umi-transaction-factory-web3js@0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))':
     dependencies:
       '@metaplex-foundation/umi': 0.8.10
-      '@metaplex-foundation/umi-web3js-adapters': 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@metaplex-foundation/umi-web3js-adapters': 0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
 
-  '@metaplex-foundation/umi-web3js-adapters@0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))':
+  '@metaplex-foundation/umi-web3js-adapters@0.8.10(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))':
     dependencies:
       '@metaplex-foundation/umi': 0.8.10
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       buffer: 6.0.3
 
-  '@metaplex-foundation/umi-web3js-adapters@0.9.1(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))':
+  '@metaplex-foundation/umi-web3js-adapters@0.9.1(@metaplex-foundation/umi@0.8.10)(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))':
     dependencies:
       '@metaplex-foundation/umi': 0.8.10
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       buffer: 6.0.3
 
   '@metaplex-foundation/umi@0.8.10':
@@ -1714,41 +1739,43 @@ snapshots:
     dependencies:
       '@noble/hashes': 1.3.3
 
-  '@noble/ed25519@1.7.3': {}
-
-  '@noble/hashes@1.3.0': {}
+  '@noble/curves@1.9.7':
+    dependencies:
+      '@noble/hashes': 1.8.0
 
   '@noble/hashes@1.3.3': {}
 
-  '@noble/secp256k1@1.7.1': {}
+  '@noble/hashes@1.8.0': {}
+
+  '@noble/hashes@1.8.2': {}
 
   '@saberhq/option-utils@1.14.11':
     dependencies:
       tslib: 2.5.0
 
-  '@saberhq/solana-contrib@1.14.11(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bn.js@5.2.1)':
+  '@saberhq/solana-contrib@1.14.11(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bn.js@5.2.5)':
     dependencies:
       '@saberhq/option-utils': 1.14.11
       '@solana/buffer-layout': 4.0.1
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       '@types/promise-retry': 1.1.3
       '@types/retry': 0.12.2
-      bn.js: 5.2.1
+      bn.js: 5.2.5
       promise-retry: 2.0.1
       retry: 0.13.1
       tiny-invariant: 1.3.1
       tslib: 2.5.0
 
-  '@solana/buffer-layout-utils@0.2.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@solana/buffer-layout-utils@0.2.0(bufferutil@4.0.7)(typescript@4.9.5)':
     dependencies:
       '@solana/buffer-layout': 4.0.1
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       bigint-buffer: 1.1.5
       bignumber.js: 9.1.1
     transitivePeerDependencies:
       - bufferutil
       - encoding
-      - supports-color
+      - typescript
       - utf-8-validate
 
   '@solana/buffer-layout@4.0.1':
@@ -1756,6 +1783,12 @@ snapshots:
       buffer: 6.0.3
 
   '@solana/codecs-core@2.0.0-experimental.8618508': {}
+
+  '@solana/codecs-core@5.5.1(typescript@4.9.5)':
+    dependencies:
+      '@solana/errors': 5.5.1(typescript@4.9.5)
+    optionalDependencies:
+      typescript: 4.9.5
 
   '@solana/codecs-data-structures@2.0.0-experimental.8618508':
     dependencies:
@@ -1766,23 +1799,37 @@ snapshots:
     dependencies:
       '@solana/codecs-core': 2.0.0-experimental.8618508
 
+  '@solana/codecs-numbers@5.5.1(typescript@4.9.5)':
+    dependencies:
+      '@solana/codecs-core': 5.5.1(typescript@4.9.5)
+      '@solana/errors': 5.5.1(typescript@4.9.5)
+    optionalDependencies:
+      typescript: 4.9.5
+
   '@solana/codecs-strings@2.0.0-experimental.8618508(fastestsmallesttextencoderdecoder@1.0.22)':
     dependencies:
       '@solana/codecs-core': 2.0.0-experimental.8618508
       '@solana/codecs-numbers': 2.0.0-experimental.8618508
       fastestsmallesttextencoderdecoder: 1.0.22
 
+  '@solana/errors@5.5.1(typescript@4.9.5)':
+    dependencies:
+      chalk: 5.6.2
+      commander: 14.0.2
+    optionalDependencies:
+      typescript: 4.9.5
+
   '@solana/options@2.0.0-experimental.8618508':
     dependencies:
       '@solana/codecs-core': 2.0.0-experimental.8618508
       '@solana/codecs-numbers': 2.0.0-experimental.8618508
 
-  '@solana/spl-account-compression@0.1.7(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@solana/spl-account-compression@0.1.7(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)':
     dependencies:
       '@metaplex-foundation/beet': 0.7.1(supports-color@8.1.1)
-      '@metaplex-foundation/beet-solana': 0.4.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      bn.js: 5.2.1
+      '@metaplex-foundation/beet-solana': 0.4.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
+      bn.js: 5.2.5
       borsh: 0.7.0
       js-sha3: 0.8.0
       typescript-collections: 1.3.3
@@ -1790,14 +1837,15 @@ snapshots:
       - bufferutil
       - encoding
       - supports-color
+      - typescript
       - utf-8-validate
 
-  '@solana/spl-account-compression@0.2.0(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@solana/spl-account-compression@0.2.0(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)':
     dependencies:
       '@metaplex-foundation/beet': 0.7.1(supports-color@8.1.1)
-      '@metaplex-foundation/beet-solana': 0.4.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      bn.js: 5.2.1
+      '@metaplex-foundation/beet-solana': 0.4.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
+      bn.js: 5.2.5
       borsh: 0.7.0
       js-sha3: 0.8.0
       typescript-collections: 1.3.3
@@ -1805,9 +1853,10 @@ snapshots:
       - bufferutil
       - encoding
       - supports-color
+      - typescript
       - utf-8-validate
 
-  '@solana/spl-token-metadata@0.1.2(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(fastestsmallesttextencoderdecoder@1.0.22)':
+  '@solana/spl-token-metadata@0.1.2(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(fastestsmallesttextencoderdecoder@1.0.22)':
     dependencies:
       '@solana/codecs-core': 2.0.0-experimental.8618508
       '@solana/codecs-data-structures': 2.0.0-experimental.8618508
@@ -1815,100 +1864,101 @@ snapshots:
       '@solana/codecs-strings': 2.0.0-experimental.8618508(fastestsmallesttextencoderdecoder@1.0.22)
       '@solana/options': 2.0.0-experimental.8618508
       '@solana/spl-type-length-value': 0.1.0
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
     transitivePeerDependencies:
       - fastestsmallesttextencoderdecoder
 
-  '@solana/spl-token@0.1.8(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@solana/spl-token@0.1.8(bufferutil@4.0.7)(typescript@4.9.5)':
     dependencies:
       '@babel/runtime': 7.21.0
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      bn.js: 5.2.1
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
+      bn.js: 5.2.5
       buffer: 6.0.3
       buffer-layout: 1.2.2
       dotenv: 10.0.0
     transitivePeerDependencies:
       - bufferutil
       - encoding
-      - supports-color
+      - typescript
       - utf-8-validate
 
-  '@solana/spl-token@0.3.7(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@solana/spl-token@0.3.7(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(typescript@4.9.5)':
     dependencies:
       '@solana/buffer-layout': 4.0.1
-      '@solana/buffer-layout-utils': 0.2.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@solana/buffer-layout-utils': 0.2.0(bufferutil@4.0.7)(typescript@4.9.5)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       buffer: 6.0.3
     transitivePeerDependencies:
       - bufferutil
       - encoding
-      - supports-color
+      - typescript
       - utf-8-validate
 
-  '@solana/spl-token@0.3.9(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@solana/spl-token@0.3.9(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(typescript@4.9.5)':
     dependencies:
       '@solana/buffer-layout': 4.0.1
-      '@solana/buffer-layout-utils': 0.2.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@solana/buffer-layout-utils': 0.2.0(bufferutil@4.0.7)(typescript@4.9.5)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       buffer: 6.0.3
     transitivePeerDependencies:
       - bufferutil
       - encoding
-      - supports-color
+      - typescript
       - utf-8-validate
 
-  '@solana/spl-token@0.4.0(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@solana/spl-token@0.4.0(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@4.9.5)':
     dependencies:
       '@solana/buffer-layout': 4.0.1
-      '@solana/buffer-layout-utils': 0.2.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/spl-token-metadata': 0.1.2(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(fastestsmallesttextencoderdecoder@1.0.22)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@solana/buffer-layout-utils': 0.2.0(bufferutil@4.0.7)(typescript@4.9.5)
+      '@solana/spl-token-metadata': 0.1.2(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(fastestsmallesttextencoderdecoder@1.0.22)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       buffer: 6.0.3
     transitivePeerDependencies:
       - bufferutil
       - encoding
       - fastestsmallesttextencoderdecoder
-      - supports-color
+      - typescript
       - utf-8-validate
 
   '@solana/spl-type-length-value@0.1.0':
     dependencies:
       buffer: 6.0.3
 
-  '@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5)':
     dependencies:
-      '@babel/runtime': 7.21.0
-      '@noble/ed25519': 1.7.3
-      '@noble/hashes': 1.3.0
-      '@noble/secp256k1': 1.7.1
+      '@babel/runtime': 7.29.17
+      '@noble/curves': 1.9.7
+      '@noble/hashes': 1.8.2
       '@solana/buffer-layout': 4.0.1
-      agentkeepalive: 4.3.0(supports-color@8.1.1)
-      bigint-buffer: 1.1.5
-      bn.js: 5.2.1
+      '@solana/codecs-numbers': 5.5.1(typescript@4.9.5)
+      agentkeepalive: 4.6.0
+      bn.js: 5.2.5
       borsh: 0.7.0
       bs58: 4.0.1
       buffer: 6.0.3
       fast-stable-stringify: 1.0.0
-      jayson: 3.7.0(bufferutil@4.0.7)(utf-8-validate@5.0.10)
-      node-fetch: 2.6.9
-      rpc-websockets: 7.5.1
-      superstruct: 0.14.2
+      jayson: 4.3.0(bufferutil@4.0.7)
+      node-fetch: 2.7.0
+      rpc-websockets: 9.3.9
+      superstruct: 2.0.2
     transitivePeerDependencies:
       - bufferutil
       - encoding
-      - supports-color
+      - typescript
       - utf-8-validate
 
-  '@tensor-hq/tensor-common@1.2.4(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@swc/helpers@0.5.24': {}
+
+  '@tensor-hq/tensor-common@1.2.4(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@4.9.5)':
     dependencies:
-      '@coral-xyz/anchor': 0.26.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@metaplex-foundation/mpl-auction-house': 2.5.1(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@metaplex-foundation/mpl-bubblegum': 0.7.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/spl-token': 0.3.7(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@coral-xyz/anchor': 0.26.0(bufferutil@4.0.7)(typescript@4.9.5)
+      '@metaplex-foundation/mpl-auction-house': 2.5.1(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
+      '@metaplex-foundation/mpl-bubblegum': 0.7.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
+      '@solana/spl-token': 0.3.7(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(typescript@4.9.5)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       axios: 0.27.2(debug@4.3.4(supports-color@8.1.1))
       big.js: 6.2.1
-      bn.js: 5.2.1
+      bn.js: 5.2.5
       borsh: 0.7.0
       bs58: 5.0.0
       exponential-backoff: 3.1.1
@@ -1919,19 +1969,20 @@ snapshots:
       - debug
       - encoding
       - supports-color
+      - typescript
       - utf-8-validate
 
-  '@tensor-hq/tensor-common@5.3.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@tensor-hq/tensor-common@5.3.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@4.9.5)':
     dependencies:
-      '@coral-xyz/anchor': 0.26.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@metaplex-foundation/mpl-auction-house': 2.5.1(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@metaplex-foundation/mpl-bubblegum': 0.7.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/spl-account-compression': 0.1.7(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/spl-token': 0.3.7(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@coral-xyz/anchor': 0.26.0(bufferutil@4.0.7)(typescript@4.9.5)
+      '@metaplex-foundation/mpl-auction-house': 2.5.1(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
+      '@metaplex-foundation/mpl-bubblegum': 0.7.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
+      '@solana/spl-account-compression': 0.1.7(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
+      '@solana/spl-token': 0.3.7(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(typescript@4.9.5)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
       axios: 0.27.2(debug@4.3.4(supports-color@8.1.1))
       big.js: 6.2.1
-      bn.js: 5.2.1
+      bn.js: 5.2.5
       borsh: 0.7.0
       bs58: 5.0.0
       exponential-backoff: 3.1.1
@@ -1942,21 +1993,22 @@ snapshots:
       - debug
       - encoding
       - supports-color
+      - typescript
       - utf-8-validate
 
-  '@tensor-hq/tensor-tests-common@0.4.0(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bn.js@5.2.1)(bufferutil@4.0.7)(chai@4.3.7)(debug@4.3.4(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@tensor-hq/tensor-tests-common@0.4.0(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bn.js@5.2.5)(bufferutil@4.0.7)(chai@4.3.7)(debug@4.3.4(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(typescript@4.9.5)':
     dependencies:
-      '@coral-xyz/anchor': 0.29.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@metaplex-foundation/mpl-bubblegum': 0.8.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@coral-xyz/anchor': 0.29.0(bufferutil@4.0.7)(typescript@4.9.5)
+      '@metaplex-foundation/mpl-bubblegum': 0.8.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
       '@metaplex-foundation/mpl-token-auth-rules': 3.0.1(@metaplex-foundation/umi@0.8.10)
-      '@metaplex-foundation/mpl-token-metadata': 2.13.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@metaplex-foundation/mpl-token-metadata': 2.13.0(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
       '@metaplex-foundation/umi': 0.8.10
       '@msgpack/msgpack': 3.0.0-beta2
-      '@saberhq/solana-contrib': 1.14.11(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bn.js@5.2.1)
-      '@solana/spl-account-compression': 0.2.0(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/spl-token': 0.3.9(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@tensor-hq/tensor-common': 1.2.4(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@tensor-oss/tensorswap-sdk': 4.2.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@saberhq/solana-contrib': 1.14.11(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bn.js@5.2.5)
+      '@solana/spl-account-compression': 0.2.0(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(supports-color@8.1.1)(typescript@4.9.5)
+      '@solana/spl-token': 0.3.9(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(typescript@4.9.5)
+      '@tensor-hq/tensor-common': 1.2.4(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@4.9.5)
+      '@tensor-oss/tensorswap-sdk': 4.3.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(typescript@4.9.5)
       bs58: 5.0.0
       chai-as-promised: 7.1.1(chai@4.3.7)
       exponential-backoff: 3.1.1
@@ -1971,19 +2023,20 @@ snapshots:
       - encoding
       - fastestsmallesttextencoderdecoder
       - supports-color
+      - typescript
       - utf-8-validate
 
-  '@tensor-oss/tensorswap-sdk@4.2.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
+  '@tensor-oss/tensorswap-sdk@4.3.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(typescript@4.9.5)':
     dependencies:
-      '@coral-xyz/anchor': 0.26.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@coral-xyz/anchor': 0.26.0(bufferutil@4.0.7)(typescript@4.9.5)
       '@msgpack/msgpack': 2.8.0
-      '@saberhq/solana-contrib': 1.14.11(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bn.js@5.2.1)
-      '@solana/spl-token': 0.4.0(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@tensor-hq/tensor-common': 5.3.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@saberhq/solana-contrib': 1.14.11(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bn.js@5.2.5)
+      '@solana/spl-token': 0.4.0(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))(bufferutil@4.0.7)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@4.9.5)
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
+      '@tensor-hq/tensor-common': 5.3.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@4.9.5)
       '@types/bn.js': 5.1.1
       big.js: 6.2.1
-      bn.js: 5.2.1
+      bn.js: 5.2.5
       js-sha256: 0.9.0
       keccak256: 1.0.6
       math-expression-evaluator: 2.0.4
@@ -1995,30 +2048,7 @@ snapshots:
       - encoding
       - fastestsmallesttextencoderdecoder
       - supports-color
-      - utf-8-validate
-
-  '@tensor-oss/tensorswap-sdk@4.3.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(utf-8-validate@5.0.10)':
-    dependencies:
-      '@coral-xyz/anchor': 0.26.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@msgpack/msgpack': 2.8.0
-      '@saberhq/solana-contrib': 1.14.11(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bn.js@5.2.1)
-      '@solana/spl-token': 0.4.0(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))(bufferutil@4.0.7)(fastestsmallesttextencoderdecoder@1.0.22)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@tensor-hq/tensor-common': 5.3.0(bufferutil@4.0.7)(debug@4.3.4(supports-color@8.1.1))(supports-color@8.1.1)(utf-8-validate@5.0.10)
-      '@types/bn.js': 5.1.1
-      big.js: 6.2.1
-      bn.js: 5.2.1
-      js-sha256: 0.9.0
-      keccak256: 1.0.6
-      math-expression-evaluator: 2.0.4
-      merkletreejs: 0.3.11
-      uuid: 8.3.2
-    transitivePeerDependencies:
-      - bufferutil
-      - debug
-      - encoding
-      - fastestsmallesttextencoderdecoder
-      - supports-color
+      - typescript
       - utf-8-validate
 
   '@tsconfig/node10@1.0.9': {}
@@ -2031,7 +2061,7 @@ snapshots:
 
   '@types/bn.js@5.1.1':
     dependencies:
-      '@types/node': 18.15.11
+      '@types/node': 18.16.1
 
   '@types/chai-as-promised@7.1.5':
     dependencies:
@@ -2041,7 +2071,7 @@ snapshots:
 
   '@types/connect@3.4.35':
     dependencies:
-      '@types/node': 18.15.11
+      '@types/node': 18.16.1
 
   '@types/json5@0.0.29':
     optional: true
@@ -2050,13 +2080,11 @@ snapshots:
 
   '@types/node@12.20.55': {}
 
-  '@types/node@18.15.11': {}
-
   '@types/node@18.16.1': {}
 
   '@types/pbkdf2@3.1.0':
     dependencies:
-      '@types/node': 18.15.11
+      '@types/node': 18.16.1
 
   '@types/promise-retry@1.1.3':
     dependencies:
@@ -2066,34 +2094,31 @@ snapshots:
 
   '@types/secp256k1@4.0.3':
     dependencies:
-      '@types/node': 18.15.11
+      '@types/node': 18.16.1
+
+  '@types/uuid@10.0.0': {}
 
   '@types/ws@7.4.7':
     dependencies:
-      '@types/node': 18.15.11
+      '@types/node': 18.16.1
 
-  '@wen-foundation/wen-new-standard@0.4.1-alpha(@solana/web3.js@1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10))':
+  '@types/ws@8.18.2':
     dependencies:
-      '@solana/web3.js': 1.75.0(bufferutil@4.0.7)(supports-color@8.1.1)(utf-8-validate@5.0.10)
+      '@types/node': 18.16.1
 
-  JSONStream@1.3.5:
+  '@wen-foundation/wen-new-standard@0.4.1-alpha(@solana/web3.js@1.99.0(bufferutil@4.0.7)(typescript@4.9.5))':
     dependencies:
-      jsonparse: 1.3.1
-      through: 2.3.8
+      '@solana/web3.js': 1.99.0(bufferutil@4.0.7)(typescript@4.9.5)
 
   acorn-walk@8.2.0: {}
 
   acorn@8.8.2: {}
 
-  agentkeepalive@4.3.0(supports-color@8.1.1):
+  agentkeepalive@4.6.0:
     dependencies:
-      debug: 4.3.4(supports-color@8.1.1)
-      depd: 2.0.0
       humanize-ms: 1.2.1
-    transitivePeerDependencies:
-      - supports-color
 
-  ansi-colors@4.1.1: {}
+  ansi-colors@4.1.3: {}
 
   ansi-regex@5.0.1: {}
 
@@ -2155,18 +2180,13 @@ snapshots:
 
   bn.js@4.12.0: {}
 
-  bn.js@5.2.1: {}
+  bn.js@5.2.5: {}
 
   borsh@0.7.0:
     dependencies:
-      bn.js: 5.2.1
+      bn.js: 5.2.5
       bs58: 4.0.1
       text-encoding-utf-8: 1.0.2
-
-  brace-expansion@1.1.11:
-    dependencies:
-      balanced-match: 1.0.2
-      concat-map: 0.0.1
 
   brace-expansion@2.0.1:
     dependencies:
@@ -2243,6 +2263,8 @@ snapshots:
       ansi-styles: 4.3.0
       supports-color: 7.2.0
 
+  chalk@5.6.2: {}
+
   check-error@1.0.2: {}
 
   chokidar@3.5.3:
@@ -2278,9 +2300,9 @@ snapshots:
     dependencies:
       delayed-stream: 1.0.0
 
-  commander@2.20.3: {}
+  commander@14.0.2: {}
 
-  concat-map@0.0.1: {}
+  commander@2.20.3: {}
 
   create-hash@1.2.0:
     dependencies:
@@ -2309,13 +2331,17 @@ snapshots:
 
   crypto-hash@1.3.0: {}
 
-  crypto-js@3.3.0: {}
-
   crypto-js@4.2.0: {}
 
   debug@4.3.4(supports-color@8.1.1):
     dependencies:
       ms: 2.1.2
+    optionalDependencies:
+      supports-color: 8.1.1
+
+  debug@4.4.3(supports-color@8.1.1):
+    dependencies:
+      ms: 2.1.3
     optionalDependencies:
       supports-color: 8.1.1
 
@@ -2329,13 +2355,11 @@ snapshots:
 
   delayed-stream@1.0.0: {}
 
-  depd@2.0.0: {}
-
   diff@3.5.0: {}
 
   diff@4.0.2: {}
 
-  diff@5.0.0: {}
+  diff@5.2.2: {}
 
   dot-case@3.0.4:
     dependencies:
@@ -2393,7 +2417,7 @@ snapshots:
   ethereumjs-util@7.1.5:
     dependencies:
       '@types/bn.js': 5.1.1
-      bn.js: 5.2.1
+      bn.js: 5.2.5
       create-hash: 1.2.0
       ethereum-cryptography: 0.1.3
       rlp: 2.2.7
@@ -2404,6 +2428,8 @@ snapshots:
       number-to-bn: 1.7.0
 
   eventemitter3@4.0.7: {}
+
+  eventemitter3@5.0.4: {}
 
   evp_bytestokey@1.0.3:
     dependencies:
@@ -2454,14 +2480,13 @@ snapshots:
     dependencies:
       is-glob: 4.0.3
 
-  glob@7.2.0:
+  glob@8.1.0:
     dependencies:
       fs.realpath: 1.0.0
       inflight: 1.0.6
       inherits: 2.0.4
-      minimatch: 3.1.2
+      minimatch: 5.1.9
       once: 1.4.0
-      path-is-absolute: 1.0.1
 
   has-flag@4.0.0: {}
 
@@ -2517,25 +2542,24 @@ snapshots:
 
   is-unicode-supported@0.1.0: {}
 
-  isomorphic-ws@4.0.1(ws@7.5.9(bufferutil@4.0.7)(utf-8-validate@5.0.10)):
+  isomorphic-ws@4.0.1(ws@7.5.15(bufferutil@4.0.7)):
     dependencies:
-      ws: 7.5.9(bufferutil@4.0.7)(utf-8-validate@5.0.10)
+      ws: 7.5.15(bufferutil@4.0.7)
 
-  jayson@3.7.0(bufferutil@4.0.7)(utf-8-validate@5.0.10):
+  jayson@4.3.0(bufferutil@4.0.7):
     dependencies:
       '@types/connect': 3.4.35
       '@types/node': 12.20.55
       '@types/ws': 7.4.7
-      JSONStream: 1.3.5
       commander: 2.20.3
       delay: 5.0.0
       es6-promisify: 5.0.0
       eyes: 0.1.8
-      isomorphic-ws: 4.0.1(ws@7.5.9(bufferutil@4.0.7)(utf-8-validate@5.0.10))
+      isomorphic-ws: 4.0.1(ws@7.5.15(bufferutil@4.0.7))
       json-stringify-safe: 5.0.1
-      lodash: 4.17.21
+      stream-json: 1.9.1
       uuid: 8.3.2
-      ws: 7.5.9(bufferutil@4.0.7)(utf-8-validate@5.0.10)
+      ws: 7.5.15(bufferutil@4.0.7)
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -2557,11 +2581,9 @@ snapshots:
       minimist: 1.2.8
     optional: true
 
-  jsonparse@1.3.1: {}
-
   keccak256@1.0.6:
     dependencies:
-      bn.js: 5.2.1
+      bn.js: 5.2.5
       buffer: 6.0.3
       keccak: 3.0.4
 
@@ -2580,8 +2602,6 @@ snapshots:
   locate-path@6.0.0:
     dependencies:
       p-locate: 5.0.0
-
-  lodash@4.17.21: {}
 
   log-symbols@4.1.0:
     dependencies:
@@ -2606,14 +2626,6 @@ snapshots:
       inherits: 2.0.4
       safe-buffer: 5.2.1
 
-  merkletreejs@0.3.10:
-    dependencies:
-      bignumber.js: 9.1.1
-      buffer-reverse: 1.0.1
-      crypto-js: 3.3.0
-      treeify: 1.1.0
-      web3-utils: 1.9.0
-
   merkletreejs@0.3.11:
     dependencies:
       bignumber.js: 9.1.1
@@ -2621,6 +2633,12 @@ snapshots:
       crypto-js: 4.2.0
       treeify: 1.1.0
       web3-utils: 1.9.0
+
+  merkletreejs@0.4.1:
+    dependencies:
+      buffer-reverse: 1.0.1
+      crypto-js: 4.2.0
+      treeify: 1.1.0
 
   mime-db@1.52.0: {}
 
@@ -2632,11 +2650,7 @@ snapshots:
 
   minimalistic-crypto-utils@1.0.1: {}
 
-  minimatch@3.1.2:
-    dependencies:
-      brace-expansion: 1.1.11
-
-  minimatch@5.0.1:
+  minimatch@5.1.9:
     dependencies:
       brace-expansion: 2.0.1
 
@@ -2646,35 +2660,32 @@ snapshots:
     dependencies:
       minimist: 1.2.8
 
-  mocha@10.2.0:
+  mocha@10.8.2:
     dependencies:
-      ansi-colors: 4.1.1
+      ansi-colors: 4.1.3
       browser-stdout: 1.3.1
       chokidar: 3.5.3
-      debug: 4.3.4(supports-color@8.1.1)
-      diff: 5.0.0
+      debug: 4.4.3(supports-color@8.1.1)
+      diff: 5.2.2
       escape-string-regexp: 4.0.0
       find-up: 5.0.0
-      glob: 7.2.0
+      glob: 8.1.0
       he: 1.2.0
       js-yaml: 4.1.0
       log-symbols: 4.1.0
-      minimatch: 5.0.1
+      minimatch: 5.1.9
       ms: 2.1.3
-      nanoid: 3.3.3
-      serialize-javascript: 6.0.0
+      serialize-javascript: 6.0.2
       strip-json-comments: 3.1.1
       supports-color: 8.1.1
-      workerpool: 6.2.1
+      workerpool: 6.5.1
       yargs: 16.2.0
-      yargs-parser: 20.2.4
+      yargs-parser: 20.2.9
       yargs-unparser: 2.0.0
 
   ms@2.1.2: {}
 
   ms@2.1.3: {}
-
-  nanoid@3.3.3: {}
 
   no-case@3.0.4:
     dependencies:
@@ -2688,6 +2699,10 @@ snapshots:
       whatwg-url: 5.0.0
 
   node-fetch@2.6.9:
+    dependencies:
+      whatwg-url: 5.0.0
+
+  node-fetch@2.7.0:
     dependencies:
       whatwg-url: 5.0.0
 
@@ -2715,8 +2730,6 @@ snapshots:
   pako@2.1.0: {}
 
   path-exists@4.0.0: {}
-
-  path-is-absolute@1.0.1: {}
 
   pathval@1.1.1: {}
 
@@ -2766,17 +2779,20 @@ snapshots:
 
   rlp@2.2.7:
     dependencies:
-      bn.js: 5.2.1
+      bn.js: 5.2.5
 
-  rpc-websockets@7.5.1:
+  rpc-websockets@9.3.9:
     dependencies:
-      '@babel/runtime': 7.21.0
-      eventemitter3: 4.0.7
-      uuid: 8.3.2
-      ws: 8.13.0(bufferutil@4.0.7)(utf-8-validate@5.0.10)
+      '@swc/helpers': 0.5.24
+      '@types/uuid': 10.0.0
+      '@types/ws': 8.18.2
+      buffer: 6.0.3
+      eventemitter3: 5.0.4
+      uuid: 14.0.3
+      ws: 8.13.0(bufferutil@4.0.7)(utf-8-validate@6.1.0)
     optionalDependencies:
       bufferutil: 4.0.7
-      utf-8-validate: 5.0.10
+      utf-8-validate: 6.1.0
 
   safe-buffer@5.2.1: {}
 
@@ -2790,7 +2806,7 @@ snapshots:
 
   semaphore@1.1.0: {}
 
-  serialize-javascript@6.0.0:
+  serialize-javascript@6.0.2:
     dependencies:
       randombytes: 2.1.0
 
@@ -2812,6 +2828,12 @@ snapshots:
       source-map: 0.6.1
 
   source-map@0.6.1: {}
+
+  stream-chain@2.2.5: {}
+
+  stream-json@1.9.1:
+    dependencies:
+      stream-chain: 2.2.5
 
   string-width@4.2.3:
     dependencies:
@@ -2836,9 +2858,9 @@ snapshots:
 
   strip-json-comments@3.1.1: {}
 
-  superstruct@0.14.2: {}
-
   superstruct@0.15.5: {}
+
+  superstruct@2.0.2: {}
 
   supports-color@7.2.0:
     dependencies:
@@ -2849,8 +2871,6 @@ snapshots:
       has-flag: 4.0.0
 
   text-encoding-utf-8@1.0.2: {}
-
-  through@2.3.8: {}
 
   tiny-invariant@1.3.1: {}
 
@@ -2864,9 +2884,9 @@ snapshots:
 
   treeify@1.1.0: {}
 
-  ts-mocha@10.0.0(mocha@10.2.0):
+  ts-mocha@10.0.0(mocha@10.8.2):
     dependencies:
-      mocha: 10.2.0
+      mocha: 10.8.2
       ts-node: 7.0.1
     optionalDependencies:
       tsconfig-paths: 3.14.2
@@ -2916,7 +2936,7 @@ snapshots:
 
   typescript@4.9.5: {}
 
-  utf-8-validate@5.0.10:
+  utf-8-validate@6.1.0:
     dependencies:
       node-gyp-build: 4.6.0
     optional: true
@@ -2925,13 +2945,15 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
+  uuid@14.0.3: {}
+
   uuid@8.3.2: {}
 
   v8-compile-cache-lib@3.0.1: {}
 
   web3-utils@1.9.0:
     dependencies:
-      bn.js: 5.2.1
+      bn.js: 5.2.5
       ethereum-bloom-filters: 1.0.10
       ethereumjs-util: 7.1.5
       ethjs-unit: 0.1.6
@@ -2946,7 +2968,7 @@ snapshots:
       tr46: 0.0.3
       webidl-conversions: 3.0.1
 
-  workerpool@6.2.1: {}
+  workerpool@6.5.1: {}
 
   wrap-ansi@7.0.0:
     dependencies:
@@ -2956,19 +2978,16 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@7.5.9(bufferutil@4.0.7)(utf-8-validate@5.0.10):
+  ws@7.5.15(bufferutil@4.0.7):
     optionalDependencies:
       bufferutil: 4.0.7
-      utf-8-validate: 5.0.10
 
-  ws@8.13.0(bufferutil@4.0.7)(utf-8-validate@5.0.10):
+  ws@8.13.0(bufferutil@4.0.7)(utf-8-validate@6.1.0):
     optionalDependencies:
       bufferutil: 4.0.7
-      utf-8-validate: 5.0.10
+      utf-8-validate: 6.1.0
 
   y18n@5.0.8: {}
-
-  yargs-parser@20.2.4: {}
 
   yargs-parser@20.2.9: {}
 
