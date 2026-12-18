@@ -6,6 +6,9 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  schedule:
+    # Weekly, because new vulnerabilities also turn up when nothing changes here.
+    - cron: "17 6 * * 1"
 
 permissions:
   contents: read
@@ -48,6 +51,21 @@ jobs:
             fi
           done
 
+      # CONTRIBUTING.md describes what to do when this fails.
+      - name: Check for known vulnerabilities
+        run: |
+          failed=0
+          folders=$(git ls-files '*pnpm-lock.yaml' | xargs dirname)
+          for folder in $folders; do
+            echo "$folder"
+            cd "$GITHUB_WORKSPACE/$folder"
+            if ! pnpm audit --audit-level=high; then
+              echo "::error::pnpm audit failed in $folder"
+              failed=1
+            fi
+          done
+          exit $failed
+
   crates:
     name: Crates
     runs-on: ubuntu-latest
@@ -86,7 +104,7 @@ jobs:
           cargo deny --locked check bans sources
           cargo deny --locked --manifest-path clients/rust/Cargo.toml check bans sources
 
-      # New advisories appear without any change here, so they must not block other work.
+      # Only reported, because updating a crate can change the programs and takes more care.
       - name: Check advisories
         continue-on-error: true
         run: cargo deny --locked --exclude-dev check advisories
