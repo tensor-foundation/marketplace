@@ -23,7 +23,7 @@ on:
         type: string
       node:
         description: Node version
-        default: 20.x
+        default: 22.x
         required: true
         type: string
       verify:

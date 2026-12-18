@@ -205,7 +205,9 @@ jobs:
         if: env.CACHE == 'true'
         uses: tensor-foundation/actions/cache-idl-generators@v2
         with:
-          path: "./.cargo/"
+          path: |
+            ./.cargo/*
+            !./.cargo/config.toml
 
       - name: Generate IDLs and clients
         run: pnpm generate

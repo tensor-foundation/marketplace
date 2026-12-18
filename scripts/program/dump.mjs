@@ -2,7 +2,7 @@
 export async function dump(rpc, outputDir, addresses) {
   if (addresses.length === 0) return;
   // Create the output directory if needed.
-  $`mkdir -p ${outputDir}`.quiet();
+  $({ quiet: true })`mkdir -p ${outputDir}`;
 
   // Copy the binaries from the chain or warn if they are different.
   await Promise.all(
@@ -33,8 +33,12 @@ export async function dump(rpc, outputDir, addresses) {
       if (hasShaChecksum) {
         await copyFromChain(address, `onchain-${binary}`, rpc, outputDir);
         const [onChainHash, localHash] = await Promise.all([
-          $`${sha} ${options} -b ${outputDir}/onchain-${binary} | cut -d ' ' -f 1`.quiet(),
-          $`${sha} ${options} -b ${outputDir}/${binary} | cut -d ' ' -f 1`.quiet(),
+          $({
+            quiet: true,
+          })`${sha} ${options} -b ${outputDir}/onchain-${binary} | cut -d ' ' -f 1`,
+          $({
+            quiet: true,
+          })`${sha} ${options} -b ${outputDir}/${binary} | cut -d ' ' -f 1`,
         ]);
 
         if (onChainHash.toString() !== localHash.toString()) {
@@ -49,7 +53,7 @@ export async function dump(rpc, outputDir, addresses) {
           );
         }
 
-        await $`rm ${outputDir}/onchain-${binary}`.quiet();
+        await $({ quiet: true })`rm ${outputDir}/onchain-${binary}`;
       } else {
         echo(
           chalk.yellow("[ WARNING ]"),
@@ -64,9 +68,13 @@ export async function dump(rpc, outputDir, addresses) {
 async function copyFromChain(address, binary, rpc, outputDir) {
   switch (binary.split(".").pop()) {
     case "json":
-      return $`solana account -u ${rpc} ${address} -o ${outputDir}/${binary} --output json >/dev/null`.quiet();
+      return $({
+        quiet: true,
+      })`solana account -u ${rpc} ${address} -o ${outputDir}/${binary} --output json >/dev/null`;
     case "so":
-      return $`solana program dump -u ${rpc} ${address} ${outputDir}/${binary} >/dev/null`.quiet();
+      return $({
+        quiet: true,
+      })`solana program dump -u ${rpc} ${address} ${outputDir}/${binary} >/dev/null`;
     default:
       echo(chalk.red(`[  ERROR  ] unknown account type for '${binary}'`));
       await $`exit 1`;

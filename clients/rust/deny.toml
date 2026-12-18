@@ -1,0 +1,101 @@
+# Rules for the crates in this folder's Cargo.lock, checked with cargo-deny.
+
+[graph]
+all-features = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+
+[bans]
+multiple-versions = "allow"
+
+# Crates that may run a build script. Read the script before adding one.
+[bans.build]
+allow-build-scripts = [
+  "ahash",
+  "anyhow",
+  "backtrace",
+  "blake3",
+  "bv",
+  "bzip2-sys",
+  "crossbeam-utils",
+  "crunchy",
+  "fs-err",
+  "generic-array",
+  "getrandom",
+  "httparse",
+  "iana-time-zone-haiku",
+  "im",
+  "indexmap",
+  "libc",
+  "libsecp256k1",
+  "lock_api",
+  "lz4-sys",
+  "memoffset",
+  "num-bigint",
+  "num-complex",
+  "num-rational",
+  "num-traits",
+  "oid-registry",
+  "parking_lot_core",
+  "paste",
+  "portable-atomic",
+  "proc-macro-error",
+  "proc-macro-error-attr",
+  "proc-macro2",
+  "rayon-core",
+  "ring",
+  "rustix",
+  "rustls",
+  "rustversion",
+  "semver",
+  "serde",
+  "serde_json",
+  "slab",
+  "solana-accounts-db",
+  "solana-address-lookup-table-program",
+  "solana-cost-model",
+  "solana-frozen-abi",
+  "solana-frozen-abi-macro",
+  "solana-perf",
+  "solana-program",
+  "solana-program-runtime",
+  "solana-runtime",
+  "solana-sdk",
+  "solana-stake-program",
+  "solana-version",
+  "solana-vote",
+  "solana-vote-program",
+  "syn",
+  "system-configuration-sys",
+  "thiserror",
+  "typenum",
+  "valuable",
+  "wasm-bindgen",
+  "wasm-bindgen-shared",
+  "winapi",
+  "winapi-i686-pc-windows-gnu",
+  "winapi-x86_64-pc-windows-gnu",
+  "windows_aarch64_gnullvm",
+  "windows_aarch64_msvc",
+  "windows_i686_gnu",
+  "windows_i686_gnullvm",
+  "windows_i686_msvc",
+  "windows_x86_64_gnu",
+  "windows_x86_64_gnullvm",
+  "windows_x86_64_msvc",
+  "zstd-safe",
+  "zstd-sys",
+]
+
+# Known advisories, and why each one is acceptable for now.
+[advisories]
+ignore = [
+  { id = "RUSTSEC-2023-0033", reason = "This crate has no zero-sized types. Fixed in borsh 0.10.4." },
+  { id = "RUSTSEC-2024-0344", reason = "solana-program requires curve25519-dalek 3. Host builds only, and no code outside the tests signs with it." },
+  { id = "RUSTSEC-2026-0204", reason = "Host builds only, through rayon. Only formatting a null pointer triggers it. Fixed in crossbeam-epoch 0.9.20." },
+  { id = "RUSTSEC-2026-0620", reason = "Only affects the simd_backend feature of curve25519-dalek, which nothing enables." },
+  { id = "RUSTSEC-2026-0650", reason = "Nothing here parses JSON. The fix needs Rust 1.71, and cargo build-sbf has 1.68." },
+  { id = "RUSTSEC-2026-0659", reason = "Nothing here parses JSON. The fix needs Rust 1.71, and cargo build-sbf has 1.68." },
+]

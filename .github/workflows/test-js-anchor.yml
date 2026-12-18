@@ -32,17 +32,20 @@ jobs:
       - name: Start validator
         uses: tensor-foundation/actions/start-validator@v3
         with:
-          node: "18.x"
+          node: ${{ env.NODE_VERSION }}
           solana: ${{ env.SOLANA_VERSION }}
           cache: ${{ env.CACHE }}
 
       - name: Install dependencies
-        working-directory: ./clients/anchor
-        run: yarn install
+        uses: tensor-foundation/actions/install-node-dependencies@v2
+        with:
+          folder: ./clients/anchor
+          cache: ${{ env.CACHE }}
+          key: clients-anchor
   
       - name: Build
         working-directory: ./clients/anchor
-        run: yarn build
+        run: pnpm build
 
       - name: Test
         working-directory: ./clients/anchor

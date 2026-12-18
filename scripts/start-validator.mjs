@@ -15,7 +15,8 @@ import {
 const restart = argv["restart"];
 
 // Keep the validator running when not using the restart flag.
-const isValidatorRunning = (await $`lsof -t -i:8899`.quiet().exitCode) === 0;
+const isValidatorRunning =
+  (await $({ quiet: true })`lsof -t -i:8899`.exitCode) === 0;
 if (!restart && isValidatorRunning) {
   echo(chalk.yellow("Local validator is already running."));
   process.exit();
@@ -41,7 +42,7 @@ echo(
 
 // Kill the validator if it's already running.
 if (isValidatorRunning) {
-  await $`pkill -f solana-test-validator`.quiet();
+  await $({ quiet: true })`pkill -f solana-test-validator`;
   await sleep(1000);
 }
 
