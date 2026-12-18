@@ -1,2 +1,7 @@
 # 7 days, in minutes
 minimumReleaseAge: 10080
+
+# The packages named in these lines ask for versions with known vulnerabilities.
+# Remove a line once its package no longer does.
+overrides:
+  toml@<5.0.1: ^5.0.1 # @metaplex-foundation/rustbin

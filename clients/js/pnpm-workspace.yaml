@@ -8,3 +8,11 @@ allowBuilds:
   esbuild: false
   fsevents: false
   utf-8-validate: false
+
+# The packages named in these lines ask for versions with known vulnerabilities.
+# Remove a line once its package no longer does.
+overrides:
+  esbuild@<0.28.1: ^0.28.1 # tsup
+  glob@<14.0.6: ^14.0.6 # @vercel/nft, rimraf 3
+  tar@<8.0.2: ^8.0.2 # @mapbox/node-pre-gyp
+  uuid@<11.1.1: ^11.1.1 # @tensor-foundation/test-helpers, jayson, rpc-websockets
