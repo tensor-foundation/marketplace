@@ -20,6 +20,9 @@ const externalRepos = getProgramFolders().flatMap(
     ] ?? [],
 );
 
+// zx prints every request with its headers, and one of them has the token.
+$.verbose = false;
+
 await Promise.all(
   externalRepos.map(async (repoInfo) => {
     var [repoPath, programAddress] = repoInfo;
@@ -77,6 +80,8 @@ await Promise.all(
     );
   }),
 );
+
+$.verbose = true;
 
 // Helper func that fetches Personal Access Token from ~/.npmrc
 function getPAT() {
